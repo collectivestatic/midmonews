@@ -6,7 +6,55 @@
     <atom:link href="https://collectivestatic.github.io/midmonews/feed.xml" rel="self" type="application/rss+xml" />
     <description>Unofficial combined feed of Jefferson City News Tribune, KRCG 13, ABC 17 News (KMIZ), KOMU 8, KBIA, and the Columbia Missourian -- built because none of them publish an easily discoverable RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 19:02:34 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 22:59:34 +0000</lastBuildDate>
+    <item>
+      <title>Education credits and financial planning can help students alleviate financial stress</title>
+      <link>https://www.columbiamissourian.com/news/higher_education/education-credits-and-financial-planning-can-help-students-alleviate-financial-stress/article_fd97368f-67c6-477f-8772-7539ea70cf21.html</link>
+      <guid isPermaLink="true">https://www.columbiamissourian.com/news/higher_education/education-credits-and-financial-planning-can-help-students-alleviate-financial-stress/article_fd97368f-67c6-477f-8772-7539ea70cf21.html</guid>
+      <pubDate>Sun, 29 Nov 2026 22:15:00 +0000</pubDate>
+      <source>Columbia Missourian</source>
+      <description>The American Opportunity Tax Credit grants up to $2,500 in education credits, and the Lifetime Learning Credit grants $2,000.</description>
+    </item>
+    <item>
+      <title>Gravois Mills home total loss after Saturday fire, pet dog dies; cause under review</title>
+      <link>https://krcgtv.com/news/local/gravois-mills-home-total-loss-after-saturday-fire-pet-dog-dies-cause-under-review</link>
+      <guid isPermaLink="true">https://krcgtv.com/news/local/gravois-mills-home-total-loss-after-saturday-fire-pet-dog-dies-cause-under-review</guid>
+      <pubDate>Sun, 29 Nov 2026 21:25:06 +0000</pubDate>
+      <source>KRCG 13</source>
+      <description></description>
+    </item>
+    <item>
+      <title>Death notices for Nov. 29, 2026</title>
+      <link>https://www.columbiamissourian.com/obituaries/death-notices-for-nov-29-2026/article_41ee1bd9-fb29-41c6-9565-1915f40b9f0b.html</link>
+      <guid isPermaLink="true">https://www.columbiamissourian.com/obituaries/death-notices-for-nov-29-2026/article_41ee1bd9-fb29-41c6-9565-1915f40b9f0b.html</guid>
+      <pubDate>Sun, 29 Nov 2026 20:00:00 +0000</pubDate>
+      <source>Columbia Missourian</source>
+      <description>Death notices for Karen S. Bryson, Susan Taylor and Nathan Thomas Eckhoff.</description>
+    </item>
+    <item>
+      <title>Swiss voters approve easing arms export rules for Western partners</title>
+      <link>https://krcgtv.com/news/nation-world/swiss-voters-approve-easing-arms-export-rules-for-western-partners</link>
+      <guid isPermaLink="true">https://krcgtv.com/news/nation-world/swiss-voters-approve-easing-arms-export-rules-for-western-partners</guid>
+      <pubDate>Sun, 29 Nov 2026 19:28:19 +0000</pubDate>
+      <source>KRCG 13</source>
+      <description></description>
+    </item>
+    <item>
+      <title>'The Hunger Games' dominates Thanksgiving box office while Disney's 'Hexed' starts slow</title>
+      <link>https://krcgtv.com/news/entertainment/the-hunger-games-dominates-thanksgiving-box-office-while-disneys-hexed-starts-slow-11-29-2026</link>
+      <guid isPermaLink="true">https://krcgtv.com/news/entertainment/the-hunger-games-dominates-thanksgiving-box-office-while-disneys-hexed-starts-slow-11-29-2026</guid>
+      <pubDate>Sun, 29 Nov 2026 19:24:35 +0000</pubDate>
+      <source>KRCG 13</source>
+      <description></description>
+    </item>
+    <item>
+      <title>Somali American Uber driver attacked near Minneapolis has died</title>
+      <link>https://krcgtv.com/news/nation-world/somali-american-uber-driver-attacked-near-minneapolis-has-died</link>
+      <guid isPermaLink="true">https://krcgtv.com/news/nation-world/somali-american-uber-driver-attacked-near-minneapolis-has-died</guid>
+      <pubDate>Sun, 29 Nov 2026 19:04:04 +0000</pubDate>
+      <source>KRCG 13</source>
+      <description></description>
+    </item>
     <item>
       <title>Five-day trial set for Jefferson City woman charged in LU student’s fatal stabbing</title>
       <link>https://krcgtv.com/news/local/five-day-trial-set-for-jefferson-city-woman-charged-in-lu-students-fatal-stabbing</link>
@@ -56,6 +104,14 @@
       <description>Democratic Kentucky Gov. Andy Beshear hinted that Georgia Sen. Jon Ossoff could replace Senate Minority Leader Chuck Schumer during a Thanksgiving episode of his podcast.</description>
     </item>
     <item>
+      <title>MU and KU rivalry extends to Salvation Army Red Kettle Challenge</title>
+      <link>https://www.komu.com/news/columbia/mu-and-ku-rivalry-extends-to-salvation-army-red-kettle-challenge/article_11b2ed96-bbe4-4fb9-96b0-3d262f546e43.html</link>
+      <guid isPermaLink="true">https://www.komu.com/news/columbia/mu-and-ku-rivalry-extends-to-salvation-army-red-kettle-challenge/article_11b2ed96-bbe4-4fb9-96b0-3d262f546e43.html</guid>
+      <pubDate>Sun, 29 Nov 2026 12:07:00 +0000</pubDate>
+      <source>KOMU 8</source>
+      <description>Salvation Army Red Kettle Challenge brings MU-KU rivalry to Columbia fundraising effort</description>
+    </item>
+    <item>
       <title>Missouri sees a decline in SNAP users, despite rising food prices</title>
       <link>https://www.komu.com/news/state/missouri-sees-a-decline-in-snap-users-despite-rising-food-prices/article_ef8c3dae-b684-5927-8d8c-eca9fe00dab1.html</link>
       <guid isPermaLink="true">https://www.komu.com/news/state/missouri-sees-a-decline-in-snap-users-despite-rising-food-prices/article_ef8c3dae-b684-5927-8d8c-eca9fe00dab1.html</guid>
@@ -88,20 +144,52 @@
       <description>Showers linger through the midday hours of Sunday before warmer temperatures are forecasted by mid-week.</description>
     </item>
     <item>
-      <title>MU and KU rivalry extends to Salvation Army Red Kettle Challenge</title>
-      <link>https://www.komu.com/news/columbia/mu-and-ku-rivalry-extends-to-salvation-army-red-kettle-challenge/article_11b2ed96-bbe4-4fb9-96b0-3d262f546e43.html</link>
-      <guid isPermaLink="true">https://www.komu.com/news/columbia/mu-and-ku-rivalry-extends-to-salvation-army-red-kettle-challenge/article_11b2ed96-bbe4-4fb9-96b0-3d262f546e43.html</guid>
+      <title>Small businesses bring holiday cheer to Ashland through annual maker's market</title>
+      <link>https://www.komu.com/news/boone/small-businesses-bring-holiday-cheer-to-ashland-through-annual-makers-market/article_a87ebf04-8bb6-45b4-8fd8-b8ed8cf53374.html</link>
+      <guid isPermaLink="true">https://www.komu.com/news/boone/small-businesses-bring-holiday-cheer-to-ashland-through-annual-makers-market/article_a87ebf04-8bb6-45b4-8fd8-b8ed8cf53374.html</guid>
       <pubDate>Sun, 29 Nov 2026 12:07:00 +0000</pubDate>
       <source>KOMU 8</source>
-      <description>Salvation Army Red Kettle Challenge brings MU-KU rivalry to Columbia fundraising effort</description>
+      <description>Two Ashland businesses came together to spread holiday cheer through a craft and small business market for mid-Missouri vendors.</description>
     </item>
     <item>
-      <title>Tariffs hit Santa too</title>
-      <link>https://www.columbiamissourian.com/opinion/darkow/tariffs-hit-santa-too/article_b9bfebef-d7ae-4348-b348-a49709f0c196.html</link>
-      <guid isPermaLink="true">https://www.columbiamissourian.com/opinion/darkow/tariffs-hit-santa-too/article_b9bfebef-d7ae-4348-b348-a49709f0c196.html</guid>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 +0000</pubDate>
+      <title>The Kitchen Bar and Grill works to keep Columbia ice rink frozen</title>
+      <link>https://www.komu.com/news/boone/the-kitchen-bar-and-grill-works-to-keep-columbia-ice-rink-frozen/article_8a7a7cc6-4be9-4595-8764-3f012608b60a.html</link>
+      <guid isPermaLink="true">https://www.komu.com/news/boone/the-kitchen-bar-and-grill-works-to-keep-columbia-ice-rink-frozen/article_8a7a7cc6-4be9-4595-8764-3f012608b60a.html</guid>
+      <pubDate>Sun, 29 Nov 2026 12:07:00 +0000</pubDate>
+      <source>KOMU 8</source>
+      <description>The Kitchen Bar and Grill is working to keep its Columbia ice rink running as colder weather gives way to warmer temperatures.</description>
+    </item>
+    <item>
+      <title>Thanksgiving travelers head home by air and road on one of the year’s busiest travel days</title>
+      <link>https://www.komu.com/news/nationworld/thanksgiving-travelers-head-home-by-air-and-road-on-one-of-the-year-s-busiest/article_10699a02-f37a-5e6e-803a-8f616ce01281.html</link>
+      <guid isPermaLink="true">https://www.komu.com/news/nationworld/thanksgiving-travelers-head-home-by-air-and-road-on-one-of-the-year-s-busiest/article_10699a02-f37a-5e6e-803a-8f616ce01281.html</guid>
+      <pubDate>Sun, 29 Nov 2026 12:07:00 +0000</pubDate>
+      <source>KOMU 8</source>
+      <description>Millions of Americans are heading home by plane and car Sunday after the Thanksgiving holiday.</description>
+    </item>
+    <item>
+      <title>Callaway County commissioners set to speak at data center community event</title>
+      <link>https://www.komu.com/news/callaway/callaway-county-commissioners-set-to-speak-at-data-center-community-event/article_aad22942-3ce6-4fe9-a9df-0c399f7d0d75.html</link>
+      <guid isPermaLink="true">https://www.komu.com/news/callaway/callaway-county-commissioners-set-to-speak-at-data-center-community-event/article_aad22942-3ce6-4fe9-a9df-0c399f7d0d75.html</guid>
+      <pubDate>Sun, 29 Nov 2026 12:07:00 +0000</pubDate>
+      <source>KOMU 8</source>
+      <description>Two Callaway County commissioners plan to discuss details of a potential data center planned near Kingdom City at a community event.</description>
+    </item>
+    <item>
+      <title>Returning Thanksgiving travelers face foggy conditions and crowded roads</title>
+      <link>https://www.komu.com/news/traffic/returning-thanksgiving-travelers-face-foggy-conditions-and-crowded-roads/article_9410e360-84dc-4429-863d-9e44fb898f9f.html</link>
+      <guid isPermaLink="true">https://www.komu.com/news/traffic/returning-thanksgiving-travelers-face-foggy-conditions-and-crowded-roads/article_9410e360-84dc-4429-863d-9e44fb898f9f.html</guid>
+      <pubDate>Sun, 29 Nov 2026 12:07:00 +0000</pubDate>
+      <source>KOMU 8</source>
+      <description>Drivers returning from the Thanksgiving holiday in mid-Missouri faced increased traffic, wet conditions and foggy weather.</description>
+    </item>
+    <item>
+      <title>Forecast: Showers to start the day ahead before a warming trend lifts temperatures for mid-week</title>
+      <link>https://www.columbiamissourian.com/weather/forecast-showers-to-start-the-day-ahead-before-a-warming-trend-lifts-temperatures-for-mid/article_5b1a459d-3dc1-55c2-ba78-7032e110944e.html</link>
+      <guid isPermaLink="true">https://www.columbiamissourian.com/weather/forecast-showers-to-start-the-day-ahead-before-a-warming-trend-lifts-temperatures-for-mid/article_5b1a459d-3dc1-55c2-ba78-7032e110944e.html</guid>
+      <pubDate>Sun, 29 Nov 2026 12:07:00 +0000</pubDate>
       <source>Columbia Missourian</source>
-      <description>Editorial cartoon by John Darkow.</description>
+      <description>Showers linger through the midday hours of Sunday before warmer temperatures are forecasted by mid-week.</description>
     </item>
     <item>
       <title>Missouri sees a decline in SNAP users, despite rising food prices</title>
@@ -110,6 +198,14 @@
       <pubDate>Sun, 29 Nov 2026 12:00:00 +0000</pubDate>
       <source>Columbia Missourian</source>
       <description>Missouri saw a decrease of 6.2% in SNAP households in one year, according to USDA Food and Nutrition Service data.</description>
+    </item>
+    <item>
+      <title>Tariffs hit Santa too</title>
+      <link>https://www.columbiamissourian.com/opinion/darkow/tariffs-hit-santa-too/article_b9bfebef-d7ae-4348-b348-a49709f0c196.html</link>
+      <guid isPermaLink="true">https://www.columbiamissourian.com/opinion/darkow/tariffs-hit-santa-too/article_b9bfebef-d7ae-4348-b348-a49709f0c196.html</guid>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 +0000</pubDate>
+      <source>Columbia Missourian</source>
+      <description>Editorial cartoon by John Darkow.</description>
     </item>
     <item>
       <title>‘Show Me the Real Odds’: Missouri launches gambling awareness website</title>
@@ -123,6 +219,14 @@
 &lt;p&gt;The post &lt;a href=&quot;https://abc17news.com/news/missouri/2026/11/29/show-me-the-real-odds-missouri-launches-gambling-awareness-website/&quot;&gt;&amp;#8216;Show Me the Real Odds&amp;#8217;: Missouri launches gambling awareness website&lt;/a&gt; appeared first on &lt;a href=&quot;https://abc17news.com&quot;&gt;ABC17NEWS&lt;/a&gt;.&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Christkindlmarkt tradition continues to grow in Jefferson City | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/nov/29/christkindlmarkt-tradition-continues-to-grow/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/christkindlmarkt-tradition-continues-to-grow/</guid>
+      <pubDate>Sun, 29 Nov 2026 10:00:50 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>People were keeping their traditions alive early Saturday morning in Jefferson City during the annual Christkindlmarkt at Central Church -- and perhaps starting some new ones.</description>
+    </item>
+    <item>
       <title>Early returns suggest more initiative petitions for Missouri's 2028 election | Jefferson City News-Tribune</title>
       <link>https://www.newstribune.com/news/2026/nov/29/early-returns-suggest-more-iniative-petitions-for/</link>
       <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/early-returns-suggest-more-iniative-petitions-for/</guid>
@@ -131,12 +235,36 @@
       <description>Renewed attention on Missouri's initiative petition process thanks to Amendment 6 has brought an influx of filings to the Secretary of State's Office.</description>
     </item>
     <item>
+      <title>Missouri proposal would establish statewide child safety standards | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/nov/29/missouri-proposal-would-establish-statewide-child/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/missouri-proposal-would-establish-statewide-child/</guid>
+      <pubDate>Sun, 29 Nov 2026 10:00:32 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>A Missouri child welfare task force has submitted draft legislation to Gov. Mike Kehoe that would define child safety in state law and require child welfare workers, judges and juvenile officers to follow a uniform process for identifying threats and determining when and how to intervene.</description>
+    </item>
+    <item>
       <title>Missouri prepares for SNAP purchase restrictions as court battles continue | Jefferson City News-Tribune</title>
       <link>https://www.newstribune.com/news/2026/nov/29/missouri-prepares-for-snap-purchase-restrictions/</link>
       <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/missouri-prepares-for-snap-purchase-restrictions/</guid>
       <pubDate>Sun, 29 Nov 2026 10:00:31 +0000</pubDate>
       <source>Jefferson City News Tribune</source>
       <description>Missouri plans to give nearly 5,000 retailers a list of candy, sugary drinks and desserts that shoppers will no longer be able to purchase with federal food benefits starting Feb. 15. But grocers worry the list could quickly become outdated as products change.</description>
+    </item>
+    <item>
+      <title>Under Bailey, Missouri AG’s office backed electronic raffles for charities | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/nov/29/under-bailey-missouri-ags-office-backed/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/under-bailey-missouri-ags-office-backed/</guid>
+      <pubDate>Sun, 29 Nov 2026 10:00:30 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>Two years before Missouri's attorney general struck a deal allowing a gambling company to temporarily keep its slot machines in nonprofits, her predecessor's office offered a broad interpretation of state law that could complicate efforts to shut them down.</description>
+    </item>
+    <item>
+      <title>McDaniel joins historic preservation council | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/nov/29/mcdaniel-joins-historic-preservation-council/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/mcdaniel-joins-historic-preservation-council/</guid>
+      <pubDate>Sun, 29 Nov 2026 10:00:11 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>On Friday, Missouri Gov. Mike Kehoe appointed a Jefferson City woman to a state advisory council.</description>
     </item>
     <item>
       <title>Capital Region earns DNV Primary Stroke Center Certification | Jefferson City News-Tribune</title>
@@ -163,12 +291,12 @@
       <description>Lab results from the first water samples collected after the U.S. Army detonation of an aging stockpile of lead-based explosives in Iowa found no evidence of contaminated drinking supplies attributed to the blast in surrounding areas, the U.S. government said on Saturday.</description>
     </item>
     <item>
-      <title>Supreme Court at crossroads over gun rights, assault weapons | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/nov/29/supreme-court-at-crossroads-over-gun-rights/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/supreme-court-at-crossroads-over-gun-rights/</guid>
-      <pubDate>Sun, 29 Nov 2026 10:00:00 +0000</pubDate>
+      <title>FROM THE STACKS: Little lights from sky cared for by nature | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/nov/29/from-the-stacks-little-lights-from-sky-cared-for/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/from-the-stacks-little-lights-from-sky-cared-for/</guid>
+      <pubDate>Sun, 29 Nov 2026 10:00:01 +0000</pubDate>
       <source>Jefferson City News Tribune</source>
-      <description>WASHINGTON -- In December 2012, a young gunman armed with an AR-15 rifle fired 154 shots in less than five minutes inside Sandy Hook Elementary School in Newtown, Connecticut.</description>
+      <description>Some of the best books for reading aloud to children are those that have something for both the child and the adult who is reading to them.</description>
     </item>
     <item>
       <title>Best winter wellness destinations to book now | Jefferson City News-Tribune</title>
@@ -179,20 +307,12 @@
       <description>Winter travel is truly underrated. Spa lines are shorter, landscapes are more dramatic and the cold-air-dark-skies combo makes a treatment feel like something you deserve rather than something indulgent.</description>
     </item>
     <item>
-      <title>Immersive theater experience provides mental-health checkups | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/nov/29/immersive-theater-experience-provides-mental/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/immersive-theater-experience-provides-mental/</guid>
+      <title>COMMENTARY: Our ‘E pluribus unum’ election makes me grateful | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/nov/29/commentary-our-e-pluribus-unum-election-makes-me/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/commentary-our-e-pluribus-unum-election-makes-me/</guid>
       <pubDate>Sun, 29 Nov 2026 10:00:00 +0000</pubDate>
       <source>Jefferson City News Tribune</source>
-      <description>CHICAGO -- Goose Kelly and Grace Hermann sat in a yellow tent squeezed in a hallway.</description>
-    </item>
-    <item>
-      <title>COMMENTARY: Young progressives won. Now comes the hard part | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/nov/29/commentary-young-progressives-won-now-comes-the/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/commentary-young-progressives-won-now-comes-the/</guid>
-      <pubDate>Sun, 29 Nov 2026 10:00:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>In my decade of working with young progressive leaders, I have noticed a striking tension. Young people have abysmally low trust in public institutions but incredibly high aspirations about what government should do and the future it should make possible for their generation.</description>
+      <description>As I prepared to tuck into my Thanksgiving meal and to enjoy the company of my extended family this week, I felt grateful for a nation where people of one identity celebrate the political victories of people of other identities. For centuries, political philosophers thought this literally was impossible -- which is why they believed diverse democracy was an oxymoron. But the American experiment proved them wrong.</description>
     </item>
     <item>
       <title>COMMENTARY: The poison of Grand Theft Auto VI | Jefferson City News-Tribune</title>
@@ -203,60 +323,12 @@
       <description>The media were excited about the Nov. 20 release of Grand Theft Auto VI, a PlayStation game that took in $3.79 billion in first-day retail sales, setting a record as the biggest entertainment launch in history.</description>
     </item>
     <item>
-      <title>YOUR OPINION: All levels of government need public hearings | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/nov/29/your-opinion-all-levels-of-government-need-public/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/your-opinion-all-levels-of-government-need-public/</guid>
+      <title>COMMENTARY: Young progressives won. Now comes the hard part | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/nov/29/commentary-young-progressives-won-now-comes-the/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/commentary-young-progressives-won-now-comes-the/</guid>
       <pubDate>Sun, 29 Nov 2026 10:00:00 +0000</pubDate>
       <source>Jefferson City News Tribune</source>
-      <description>Frank Rycyk,</description>
-    </item>
-    <item>
-      <title>Killed your sourdough starter? San Diego scientist made one that lives on the shelf | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/nov/29/killed-your-sourdough-starter-san-diego-scientist/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/killed-your-sourdough-starter-san-diego-scientist/</guid>
-      <pubDate>Sun, 29 Nov 2026 10:00:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>Cameron Martino kept killing his sourdough starter. So the San Diego microbiologist took the problem to his lab.</description>
-    </item>
-    <item>
-      <title>Traveling with children in Mexico? New rules require proof of relationship | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/nov/29/traveling-with-children-in-mexico-new-rules/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/traveling-with-children-in-mexico-new-rules/</guid>
-      <pubDate>Sun, 29 Nov 2026 10:00:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>Those traveling with children through Mexico must carry documents proving their relationship to them, as tourism service providers are now required to verify such paperwork under an updated federal law that took effect earlier this month.</description>
-    </item>
-    <item>
-      <title>Zelenskyy takes shot at Trump for calling Putin ‘my friend’ | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/nov/29/zelenskyy-takes-shot-at-trump-for-calling-putin/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/zelenskyy-takes-shot-at-trump-for-calling-putin/</guid>
-      <pubDate>Sun, 29 Nov 2026 10:00:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>Ukraine's Volodymyr Zelenskyy on Friday took a shot at President Donald Trump for calling Vladimir Putin &quot;my friend&quot; at their recent summit with the Russian leader.</description>
-    </item>
-    <item>
-      <title>COMMENTARY: Our ‘E pluribus unum’ election makes me grateful | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/nov/29/commentary-our-e-pluribus-unum-election-makes-me/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/commentary-our-e-pluribus-unum-election-makes-me/</guid>
-      <pubDate>Sun, 29 Nov 2026 10:00:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>As I prepared to tuck into my Thanksgiving meal and to enjoy the company of my extended family this week, I felt grateful for a nation where people of one identity celebrate the political victories of people of other identities. For centuries, political philosophers thought this literally was impossible -- which is why they believed diverse democracy was an oxymoron. But the American experiment proved them wrong.</description>
-    </item>
-    <item>
-      <title>Twin Cities take different approaches to copper-wire thefts | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/nov/29/twin-cities-take-different-approaches-to-copper/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/twin-cities-take-different-approaches-to-copper/</guid>
-      <pubDate>Sun, 29 Nov 2026 10:00:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>MINNEAPOLIS -- Copper-wire thefts have cost Minneapolis and St. Paul millions of dollars to reilluminate miles of darkened streets. One city has been cracking down hard on the culprits. The other less so.</description>
-    </item>
-    <item>
-      <title>South Africa open to talks to reset relations with hostile US | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/nov/29/south-africa-open-to-talks-to-reset-relations/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/south-africa-open-to-talks-to-reset-relations/</guid>
-      <pubDate>Sun, 29 Nov 2026 10:00:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>South Africa won't wait out the remainder of President Donald Trump's term in office before trying to repair its fractured relationship with his administration and remains open to more talks even as it further diversifies its trade relations, its foreign minister said.</description>
+      <description>In my decade of working with young progressive leaders, I have noticed a striking tension. Young people have abysmally low trust in public institutions but incredibly high aspirations about what government should do and the future it should make possible for their generation.</description>
     </item>
     <item>
       <title>Famed Bay Area poet wins National Book Award, inspired Oscar winner | Jefferson City News-Tribune</title>
@@ -267,12 +339,44 @@
       <description>SAN JOSE, Calif. -- Brenda Hillman, an internationally acclaimed poet and professor emerita at Saint Mary's College of California in Moraga, has received one of the highest honors in American literature.</description>
     </item>
     <item>
-      <title>YOUR OPINION: The ‘Beloved Community’ | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/nov/29/your-opinion-the-beloved-community/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/your-opinion-the-beloved-community/</guid>
+      <title>Immersive theater experience provides mental-health checkups | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/nov/29/immersive-theater-experience-provides-mental/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/immersive-theater-experience-provides-mental/</guid>
       <pubDate>Sun, 29 Nov 2026 10:00:00 +0000</pubDate>
       <source>Jefferson City News Tribune</source>
-      <description>Betty Cooper</description>
+      <description>CHICAGO -- Goose Kelly and Grace Hermann sat in a yellow tent squeezed in a hallway.</description>
+    </item>
+    <item>
+      <title>Killed your sourdough starter? San Diego scientist made one that lives on the shelf | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/nov/29/killed-your-sourdough-starter-san-diego-scientist/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/killed-your-sourdough-starter-san-diego-scientist/</guid>
+      <pubDate>Sun, 29 Nov 2026 10:00:00 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>Cameron Martino kept killing his sourdough starter. So the San Diego microbiologist took the problem to his lab.</description>
+    </item>
+    <item>
+      <title>South Africa open to talks to reset relations with hostile US | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/nov/29/south-africa-open-to-talks-to-reset-relations/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/south-africa-open-to-talks-to-reset-relations/</guid>
+      <pubDate>Sun, 29 Nov 2026 10:00:00 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>South Africa won't wait out the remainder of President Donald Trump's term in office before trying to repair its fractured relationship with his administration and remains open to more talks even as it further diversifies its trade relations, its foreign minister said.</description>
+    </item>
+    <item>
+      <title>Supreme Court at crossroads over gun rights, assault weapons | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/nov/29/supreme-court-at-crossroads-over-gun-rights/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/supreme-court-at-crossroads-over-gun-rights/</guid>
+      <pubDate>Sun, 29 Nov 2026 10:00:00 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>WASHINGTON -- In December 2012, a young gunman armed with an AR-15 rifle fired 154 shots in less than five minutes inside Sandy Hook Elementary School in Newtown, Connecticut.</description>
+    </item>
+    <item>
+      <title>Traveling with children in Mexico? New rules require proof of relationship | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/nov/29/traveling-with-children-in-mexico-new-rules/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/traveling-with-children-in-mexico-new-rules/</guid>
+      <pubDate>Sun, 29 Nov 2026 10:00:00 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>Those traveling with children through Mexico must carry documents proving their relationship to them, as tourism service providers are now required to verify such paperwork under an updated federal law that took effect earlier this month.</description>
     </item>
     <item>
       <title>Trump turns tide, scores early wins in defamation lawsuits | Jefferson City News-Tribune</title>
@@ -281,6 +385,70 @@
       <pubDate>Sun, 29 Nov 2026 10:00:00 +0000</pubDate>
       <source>Jefferson City News Tribune</source>
       <description>President Donald Trump's poor track record in court in his defamation lawsuits against the press over the years is starting to turn around -- at least for now.</description>
+    </item>
+    <item>
+      <title>Twin Cities take different approaches to copper-wire thefts | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/nov/29/twin-cities-take-different-approaches-to-copper/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/twin-cities-take-different-approaches-to-copper/</guid>
+      <pubDate>Sun, 29 Nov 2026 10:00:00 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>MINNEAPOLIS -- Copper-wire thefts have cost Minneapolis and St. Paul millions of dollars to reilluminate miles of darkened streets. One city has been cracking down hard on the culprits. The other less so.</description>
+    </item>
+    <item>
+      <title>YOUR OPINION: All levels of government need public hearings | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/nov/29/your-opinion-all-levels-of-government-need-public/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/your-opinion-all-levels-of-government-need-public/</guid>
+      <pubDate>Sun, 29 Nov 2026 10:00:00 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>Frank Rycyk,</description>
+    </item>
+    <item>
+      <title>YOUR OPINION: The ‘Beloved Community’ | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/nov/29/your-opinion-the-beloved-community/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/your-opinion-the-beloved-community/</guid>
+      <pubDate>Sun, 29 Nov 2026 10:00:00 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>Betty Cooper</description>
+    </item>
+    <item>
+      <title>Zelenskyy takes shot at Trump for calling Putin ‘my friend’ | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/nov/29/zelenskyy-takes-shot-at-trump-for-calling-putin/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/zelenskyy-takes-shot-at-trump-for-calling-putin/</guid>
+      <pubDate>Sun, 29 Nov 2026 10:00:00 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>Ukraine's Volodymyr Zelenskyy on Friday took a shot at President Donald Trump for calling Vladimir Putin &quot;my friend&quot; at their recent summit with the Russian leader.</description>
+    </item>
+    <item>
+      <title>Coming to Jefferson City | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/nov/29/d9966ae4/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/d9966ae4/</guid>
+      <pubDate>Sun, 29 Nov 2026 10:00:00 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>Here's a list of events coming to Missouri's Capital City in the coming weeks:</description>
+    </item>
+    <item>
+      <title>Iconic balloons wow crowds during postponed Thanksgiving Day Parade | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/nov/29/iconic-balloons-wow-crowds-during-postponed/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/iconic-balloons-wow-crowds-during-postponed/</guid>
+      <pubDate>Sun, 29 Nov 2026 10:00:00 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>NEW YORK -- The 100th Macy's Thanksgiving Day Parade drew jubilant cheers Saturday as massive balloons once again soared above Sixth Avenue, with scores of onlookers enjoying the annual kick-off to Christmas, which had been abruptly postponed due to a massive coastal storm that hit the city.</description>
+    </item>
+    <item>
+      <title>ON GARDENING: Rockin Fuchsia salvia named 2027 ‘Landscape Annual of the Year’ | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/nov/29/on-gardening-rockin-fuchsia-salvia-named-2027/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/on-gardening-rockin-fuchsia-salvia-named-2027/</guid>
+      <pubDate>Sun, 29 Nov 2026 10:00:00 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>Rockin Fuchsia salvia is getting some much overdue press as it has been selected as Proven Winners' &quot;Landscape Annual of the Year.&quot;</description>
+    </item>
+    <item>
+      <title>Netanyahu offers to step aside in unity deal with Eisenkot | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/nov/29/netanyahu-offers-to-step-aside-in-unity-deal-with/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/netanyahu-offers-to-step-aside-in-unity-deal-with/</guid>
+      <pubDate>Sun, 29 Nov 2026 10:00:00 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>Benjamin Netanyahu said he's willing to step down as Israeli prime minister and form a unity government under Gadi Eisenkot as he tries a last-ditch effort to avoid being left out of the next coalition.</description>
     </item>
     <item>
       <title>Black Friday spending jumps, backed by strong demand for electronics | Jefferson City News-Tribune</title>
@@ -313,6 +481,30 @@
       <pubDate>Sun, 29 Nov 2026 06:17:00 +0000</pubDate>
       <source>Jefferson City News Tribune</source>
       <description>Trailing for the first time in more than a month and a berth in the Class 5 state championship game hanging in the balance, you couldn’t help but think there might have been a sense of panic. The Grain Valley Eagles scored a touchdown and a 2-point conversion with 3:20 remaining in the fourth quarter to take an 18-17 lead against the Helias Crusaders in the state semifinals Saturday afternoon. Nope. There was just belief.</description>
+    </item>
+    <item>
+      <title>Centralia edges Blair Oaks 14-7 in Class 2 state semifinals | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/nov/29/centralia-edges-blair-oaks-14-7-in-class-2-state-semifinals/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/centralia-edges-blair-oaks-14-7-in-class-2-state-semifinals/</guid>
+      <pubDate>Sun, 29 Nov 2026 06:16:00 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>The Blair Oaks Falcons and the Centralia Panthers went 15 consecutive full possessions without either team scoring Saturday afternoon. Blair Oaks struck first. Centralia answered back twice. The Class 2 state semifinal game came down to the final few seconds, but Centralia got the necessary red-zone stop. The Panthers avenged last year’s loss in the district title game by defeating the Falcons 14-7 at Miller Field to reach the Class 2 state championship game.</description>
+    </item>
+    <item>
+      <title>Thayer surges past Tipton 52-26 in Class 1 state semifinals | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/nov/29/thayer-surges-past-tipton-52-26-in-class-1-state-semifinals/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/thayer-surges-past-tipton-52-26-in-class-1-state-semifinals/</guid>
+      <pubDate>Sun, 29 Nov 2026 06:15:00 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>The Tipton Cardinals had all the momentum when Andrew Bestgen crossed the goal line on their second possession of the second half for what would have been a go-ahead touchdown. But a block in the back penalty negated the would-be score and brought up fourth-and-3, and the Cardinals were unable to convert. The Thayer Bobcats then scored 22 unanswered points to run away with a 52-26 victory Saturday afternoon in the Class 1 state semifinals at Tipton High School.</description>
+    </item>
+    <item>
+      <title>Missouri’s 20-point lead disappears in 34-31 loss to Oklahoma | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/nov/29/missouris-20-point-lead-disappears-in-34-31-loss-to-oklahoma/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/29/missouris-20-point-lead-disappears-in-34-31-loss-to-oklahoma/</guid>
+      <pubDate>Sun, 29 Nov 2026 06:14:00 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>It was a first half to remember and a second half to forget Saturday for the Missouri Tigers. The Tigers raced out to a 20-0 lead in the first 26-plus minutes against Oklahoma, but the Sooners responded with a 24-0 run to move in front. Missouri was never able to regain the lead, and Oklahoma forced its third takeaway of the game on the Tigers’ final drive to post a 34-31 Southeastern Conference victory to spoil Senior Night at Faurot Field.</description>
     </item>
     <item>
       <title>Top 25 Capsules: Auburn pulls off stunning upset of No. 6 Alabama | Jefferson City News-Tribune</title>
@@ -445,12 +637,68 @@
       <description>Auburn snapped its six game losing streak to Alabama with a win in Tuscaloosa as it likely pushed the Tide out of the CFP.</description>
     </item>
     <item>
+      <title>U.S. military says it disabled another ship that tried to breach naval blockade on Iranian ports</title>
+      <link>https://www.columbiamissourian.com/news/nation_world/u-s-military-says-it-disabled-another-ship-that-tried-to-breach-naval-blockade-on/article_0435c43c-0351-545b-b0db-44c04013b8f0.html</link>
+      <guid isPermaLink="true">https://www.columbiamissourian.com/news/nation_world/u-s-military-says-it-disabled-another-ship-that-tried-to-breach-naval-blockade-on/article_0435c43c-0351-545b-b0db-44c04013b8f0.html</guid>
+      <pubDate>Sat, 28 Nov 2026 23:22:00 +0000</pubDate>
+      <source>Columbia Missourian</source>
+      <description>The Pacific Archer is at least the 15th disclosed vessel to be disabled by the U.S. military since the blockade began.</description>
+    </item>
+    <item>
+      <title>Zelenskyy urges U.S. to pressure Putin and questions Trump's reference to Putin as a 'friend'</title>
+      <link>https://www.columbiamissourian.com/news/nation_world/zelenskyy-urges-u-s-to-pressure-putin-and-questions-trumps-reference-to-putin-as-a/article_ba37880c-8789-5619-b723-2f7595dca768.html</link>
+      <guid isPermaLink="true">https://www.columbiamissourian.com/news/nation_world/zelenskyy-urges-u-s-to-pressure-putin-and-questions-trumps-reference-to-putin-as-a/article_ba37880c-8789-5619-b723-2f7595dca768.html</guid>
+      <pubDate>Sat, 28 Nov 2026 23:19:00 +0000</pubDate>
+      <source>Columbia Missourian</source>
+      <description>Ukrainian President Volodymyr Zelenskyy has expressed frustration with the U.S. approach to Russian leader Vladimir Putin.</description>
+    </item>
+    <item>
+      <title>U.N. expert Albanese leaves Costa Rica after being denied entry, stuck at airport</title>
+      <link>https://www.columbiamissourian.com/news/nation_world/u-n-expert-albanese-leaves-costa-rica-after-being-denied-entry-stuck-at-airport/article_2c970a19-df1b-5cf2-9759-74cb2db688fa.html</link>
+      <guid isPermaLink="true">https://www.columbiamissourian.com/news/nation_world/u-n-expert-albanese-leaves-costa-rica-after-being-denied-entry-stuck-at-airport/article_2c970a19-df1b-5cf2-9759-74cb2db688fa.html</guid>
+      <pubDate>Sat, 28 Nov 2026 23:08:00 +0000</pubDate>
+      <source>Columbia Missourian</source>
+      <description>A U.N. expert on the Palestinian territories has arrived in Mexico to cheers from supporters.</description>
+    </item>
+    <item>
       <title>Washington beats No. 14 Oregon 33-27 in 2OT to leave Ducks, Hawkeyes out of Big Ten title game</title>
       <link>https://www.columbiamissourian.com/sports/other_sports/washington-beats-no-14-oregon-33-27-in-2ot-to-leave-ducks-hawkeyes-out-of/article_3a0d2940-daeb-4a33-b89d-42b7a4eb75ce.html</link>
       <guid isPermaLink="true">https://www.columbiamissourian.com/sports/other_sports/washington-beats-no-14-oregon-33-27-in-2ot-to-leave-ducks-hawkeyes-out-of/article_3a0d2940-daeb-4a33-b89d-42b7a4eb75ce.html</guid>
       <pubDate>Sat, 28 Nov 2026 22:58:00 +0000</pubDate>
       <source>Columbia Missourian</source>
       <description>EUGENE, Ore. — Demond Williams Jr. threw three touchdown passes and ran for a score and Washington outlasted No. 14 Oregon 33-27 in double overtime Saturday night, leaving the Ducks</description>
+    </item>
+    <item>
+      <title>Parts of the U.S. clean up, power being restored after Thanksgiving storm soaks East Coast</title>
+      <link>https://www.columbiamissourian.com/news/nation_world/parts-of-the-u-s-clean-up-power-being-restored-after-thanksgiving-storm-soaks-east/article_11d39013-8c31-5e9f-bcf8-419daa026bfa.html</link>
+      <guid isPermaLink="true">https://www.columbiamissourian.com/news/nation_world/parts-of-the-u-s-clean-up-power-being-restored-after-thanksgiving-storm-soaks-east/article_11d39013-8c31-5e9f-bcf8-419daa026bfa.html</guid>
+      <pubDate>Sat, 28 Nov 2026 22:53:00 +0000</pubDate>
+      <source>Columbia Missourian</source>
+      <description>The storms caused travel disruptions, downed trees, and water rescues from New York to Virginia.</description>
+    </item>
+    <item>
+      <title>Voters delivered a rebuke. But Trump is sticking to his agenda</title>
+      <link>https://www.columbiamissourian.com/news/nation_world/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda/article_8f8a5c0a-a835-5dce-b61d-78b296126585.html</link>
+      <guid isPermaLink="true">https://www.columbiamissourian.com/news/nation_world/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda/article_8f8a5c0a-a835-5dce-b61d-78b296126585.html</guid>
+      <pubDate>Sat, 28 Nov 2026 22:50:00 +0000</pubDate>
+      <source>Columbia Missourian</source>
+      <description>Experts say Trump's unwillingness to adapt is politically self-destructive.</description>
+    </item>
+    <item>
+      <title>United Fidelity Bank seized in biggest U.S. bank failure since 2024</title>
+      <link>https://www.columbiamissourian.com/news/nation_world/united-fidelity-bank-seized-in-biggest-u-s-bank-failure-since-2024/article_768eef47-1e94-5033-8ea5-14c75722b770.html</link>
+      <guid isPermaLink="true">https://www.columbiamissourian.com/news/nation_world/united-fidelity-bank-seized-in-biggest-u-s-bank-failure-since-2024/article_768eef47-1e94-5033-8ea5-14c75722b770.html</guid>
+      <pubDate>Sat, 28 Nov 2026 22:47:00 +0000</pubDate>
+      <source>Columbia Missourian</source>
+      <description>The Federal Deposit Insurance Corp. says First Citizens Bank will take over all of United Fidelity's deposits and assets.</description>
+    </item>
+    <item>
+      <title>Postponed Macy's 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns</title>
+      <link>https://www.columbiamissourian.com/news/nation_world/postponed-macys-100th-thanksgiving-day-parade-gets-a-do-over-with-100-balloons-and-1/article_b2c42a2a-62f3-5eec-a786-08f04e670639.html</link>
+      <guid isPermaLink="true">https://www.columbiamissourian.com/news/nation_world/postponed-macys-100th-thanksgiving-day-parade-gets-a-do-over-with-100-balloons-and-1/article_b2c42a2a-62f3-5eec-a786-08f04e670639.html</guid>
+      <pubDate>Sat, 28 Nov 2026 22:40:00 +0000</pubDate>
+      <source>Columbia Missourian</source>
+      <description>The parade began Saturday and featured the same balloons, floats, and most of the celebrities originally planned for Thursday.</description>
     </item>
     <item>
       <title>The Supreme Court will decide whether assault weapons bans violate the Second Amendment</title>
@@ -522,6 +770,14 @@
       <guid isPermaLink="true">https://www.komu.com/weather/forecast-rain-returns-to-the-region-late-saturday-into-sunday-morning/article_7df1e2d5-1045-4173-9a2b-78f2b3c1002d.html</guid>
       <pubDate>Sat, 28 Nov 2026 22:23:00 +0000</pubDate>
       <source>KOMU 8</source>
+      <description>Showers will occur late Saturday night and Sunday morning. Once the system passes, winds will be strong gusting up to 35 mph.</description>
+    </item>
+    <item>
+      <title>Forecast: Rain returns to the region late Saturday into Sunday morning</title>
+      <link>https://www.columbiamissourian.com/weather/forecast-rain-returns-to-the-region-late-saturday-into-sunday-morning/article_d4c3110f-c710-59a3-b30e-56985811b179.html</link>
+      <guid isPermaLink="true">https://www.columbiamissourian.com/weather/forecast-rain-returns-to-the-region-late-saturday-into-sunday-morning/article_d4c3110f-c710-59a3-b30e-56985811b179.html</guid>
+      <pubDate>Sat, 28 Nov 2026 22:23:00 +0000</pubDate>
+      <source>Columbia Missourian</source>
       <description>Showers will occur late Saturday night and Sunday morning. Once the system passes, winds will be strong gusting up to 35 mph.</description>
     </item>
     <item>
@@ -622,16 +878,16 @@
     </item>
     <item>
       <title>Thanksgiving snow serves as reminder for winter weather preparedness</title>
-      <link>https://www.columbiamissourian.com/thanksgiving-snow-serves-as-reminder-for-winter-weather-preparedness/article_58704b80-5428-426c-a8b4-1a5aedc5e1f9.html</link>
-      <guid isPermaLink="true">https://www.columbiamissourian.com/thanksgiving-snow-serves-as-reminder-for-winter-weather-preparedness/article_58704b80-5428-426c-a8b4-1a5aedc5e1f9.html</guid>
+      <link>https://www.columbiamissourian.com/news/local/thanksgiving-snow-serves-as-reminder-for-winter-weather-preparedness/article_58704b80-5428-426c-a8b4-1a5aedc5e1f9.html</link>
+      <guid isPermaLink="true">https://www.columbiamissourian.com/news/local/thanksgiving-snow-serves-as-reminder-for-winter-weather-preparedness/article_58704b80-5428-426c-a8b4-1a5aedc5e1f9.html</guid>
       <pubDate>Sat, 28 Nov 2026 16:27:00 +0000</pubDate>
       <source>Columbia Missourian</source>
       <description>Residents can read up on how to address frozen pipes, ice dams, snow shoveling and more.</description>
     </item>
     <item>
       <title>Thanksgiving snow serves as reminder for winter weather preparedness</title>
-      <link>https://www.columbiamissourian.com/news/local/thanksgiving-snow-serves-as-reminder-for-winter-weather-preparedness/article_58704b80-5428-426c-a8b4-1a5aedc5e1f9.html</link>
-      <guid isPermaLink="true">https://www.columbiamissourian.com/news/local/thanksgiving-snow-serves-as-reminder-for-winter-weather-preparedness/article_58704b80-5428-426c-a8b4-1a5aedc5e1f9.html</guid>
+      <link>https://www.columbiamissourian.com/thanksgiving-snow-serves-as-reminder-for-winter-weather-preparedness/article_58704b80-5428-426c-a8b4-1a5aedc5e1f9.html</link>
+      <guid isPermaLink="true">https://www.columbiamissourian.com/thanksgiving-snow-serves-as-reminder-for-winter-weather-preparedness/article_58704b80-5428-426c-a8b4-1a5aedc5e1f9.html</guid>
       <pubDate>Sat, 28 Nov 2026 16:27:00 +0000</pubDate>
       <source>Columbia Missourian</source>
       <description>Residents can read up on how to address frozen pipes, ice dams, snow shoveling and more.</description>
@@ -715,267 +971,6 @@
       <pubDate>Sat, 28 Nov 2026 13:31:00 +0000</pubDate>
       <source>KOMU 8</source>
       <description>Business Loop 70 will narrow to one lane under Interstate 70 in Columbia daily next week for crews to widen the I-70 bridge.</description>
-    </item>
-    <item>
-      <title>Mid-Missouri alpaca farm offers fuzzy gifts for the holidays</title>
-      <link>https://www.komu.com/news/columbia/mid-missouri-alpaca-farm-offers-fuzzy-gifts-for-the-holidays/article_0238be23-afc0-4427-b5dc-f3eba03358c6.html</link>
-      <guid isPermaLink="true">https://www.komu.com/news/columbia/mid-missouri-alpaca-farm-offers-fuzzy-gifts-for-the-holidays/article_0238be23-afc0-4427-b5dc-f3eba03358c6.html</guid>
-      <pubDate>Sat, 28 Nov 2026 13:31:00 +0000</pubDate>
-      <source>KOMU 8</source>
-      <description>Coats' High Ridge Alpaca Farm uses the fiber from its own alpacas to craft handmade holiday gifts in Columbia.</description>
-    </item>
-    <item>
-      <title>MoDOT set to resume Clark Lane sidewalk project in December</title>
-      <link>https://www.komu.com/news/columbia/modot-set-to-resume-clark-lane-sidewalk-project-in-december/article_947a05fd-db34-4b0c-a4da-22649b17081b.html</link>
-      <guid isPermaLink="true">https://www.komu.com/news/columbia/modot-set-to-resume-clark-lane-sidewalk-project-in-december/article_947a05fd-db34-4b0c-a4da-22649b17081b.html</guid>
-      <pubDate>Sat, 28 Nov 2026 13:31:00 +0000</pubDate>
-      <source>KOMU 8</source>
-      <description>MoDOT crews will work to upgrade accessibility on Clark Lane sidewalks starting Dec. 1.</description>
-    </item>
-    <item>
-      <title>Japanese man seriously injured in suspected DWI crash in Phelps County</title>
-      <link>https://www.komu.com/news/midmissourinews/japanese-man-seriously-injured-in-suspected-dwi-crash-in-phelps-county/article_d1741acf-3daf-465e-ae3d-d7dbad789c9c.html</link>
-      <guid isPermaLink="true">https://www.komu.com/news/midmissourinews/japanese-man-seriously-injured-in-suspected-dwi-crash-in-phelps-county/article_d1741acf-3daf-465e-ae3d-d7dbad789c9c.html</guid>
-      <pubDate>Sat, 28 Nov 2026 13:31:00 +0000</pubDate>
-      <source>KOMU 8</source>
-      <description>A Japanese man, who was a pedestrian, was struck and seriously injured by an SUV in a possible DWI crash in Phelps County on Friday.</description>
-    </item>
-    <item>
-      <title>Preliminary tests show no lead in water bodies near Iowa detonation, EPA says</title>
-      <link>https://www.komu.com/news/nationworld/preliminary-tests-show-no-lead-in-water-bodies-near-iowa-detonation-epa-says/article_7c4cf2c2-70ce-518a-8382-9a9b2b0c6541.html</link>
-      <guid isPermaLink="true">https://www.komu.com/news/nationworld/preliminary-tests-show-no-lead-in-water-bodies-near-iowa-detonation-epa-says/article_7c4cf2c2-70ce-518a-8382-9a9b2b0c6541.html</guid>
-      <pubDate>Sat, 28 Nov 2026 13:31:00 +0000</pubDate>
-      <source>KOMU 8</source>
-      <description>Preliminary tests from around the site of an ammunition explosion in Iowa show no elevated lead levels in public water supplies.</description>
-    </item>
-    <item>
-      <title>Supreme Court to tackle AR-15 bans in blockbuster Second Amendment case</title>
-      <link>https://www.komu.com/news/nationworld/supreme-court-to-tackle-ar-15-bans-in-blockbuster-second-amendment-case/article_4cb84d62-df8d-568e-8422-c7f39b3d4a28.html</link>
-      <guid isPermaLink="true">https://www.komu.com/news/nationworld/supreme-court-to-tackle-ar-15-bans-in-blockbuster-second-amendment-case/article_4cb84d62-df8d-568e-8422-c7f39b3d4a28.html</guid>
-      <pubDate>Sat, 28 Nov 2026 13:31:00 +0000</pubDate>
-      <source>KOMU 8</source>
-      <description>The Supreme Court is set to hear a notable Second Amendment case over state and local bans on &quot;assault-style&quot; weapons like the AR-15.</description>
-    </item>
-    <item>
-      <title>Forecast: Don't forget your umbrella for any evening plans</title>
-      <link>https://www.komu.com/weather/forecast-dont-forget-your-umbrella-for-any-evening-plans/article_20268624-b337-46f6-bcf0-978933242f55.html</link>
-      <guid isPermaLink="true">https://www.komu.com/weather/forecast-dont-forget-your-umbrella-for-any-evening-plans/article_20268624-b337-46f6-bcf0-978933242f55.html</guid>
-      <pubDate>Sat, 28 Nov 2026 13:31:00 +0000</pubDate>
-      <source>KOMU 8</source>
-      <description>It will be a cold and and rainy day tomorrow before we see warm and sunny weather ahead.</description>
-    </item>
-    <item>
-      <title>Mizzou hosts last home football game during busy travel weekend</title>
-      <link>https://abc17news.com/news/columbia/2026/11/28/mizzou-hosts-last-home-football-game-during-busy-travel-weekend/</link>
-      <guid isPermaLink="true">https://abc17news.com/news/columbia/2026/11/28/mizzou-hosts-last-home-football-game-during-busy-travel-weekend/</guid>
-      <pubDate>Sat, 28 Nov 2026 10:48:56 +0000</pubDate>
-      <source>ABC 17 News (KMIZ)</source>
-      <description>&lt;div&gt;&lt;img width=&quot;1024&quot; height=&quot;574&quot; src=&quot;https://abc17news.b-cdn.net/abc17news.com/2020/09/Screen-Shot-2020-09-23-at-2.57.49-PM.png&quot; class=&quot;attachment-large size-large wp-post-image&quot; alt=&quot;&quot; style=&quot;margin-bottom: 15px;&quot; decoding=&quot;async&quot; fetchpriority=&quot;high&quot; /&gt;&lt;/div&gt;
-&lt;p&gt;The University of Missouri will host its last home football game of the season against Oklahoma on Saturday.&lt;/p&gt;
-&lt;p&gt;Fans heading to the 3:15 p.m. kickoff at Memorial Stadium should plan for possible traffic delays amid a busy holiday travel weekend.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://abc17news.com/news/columbia/2026/11/28/mizzou-hosts-last-home-football-game-during-busy-travel-weekend/&quot;&gt;Mizzou hosts last home football game during busy travel weekend&lt;/a&gt; appeared first on &lt;a href=&quot;https://abc17news.com&quot;&gt;ABC17NEWS&lt;/a&gt;.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Alphabet Could Become the World's Biggest Company in 5 Years - How to Prepare Your Retirement Portfolio</title>
-      <link>https://krcgtv.com/money/investing/alphabet-biggest-company-retirement-portfolio</link>
-      <guid isPermaLink="true">https://krcgtv.com/money/investing/alphabet-biggest-company-retirement-portfolio</guid>
-      <pubDate>Sat, 28 Nov 2026 10:30:00 +0000</pubDate>
-      <source>KRCG 13</source>
-      <description>One prediction says Alphabet could overtake Nvidia as the world's biggest company. Here is how much exposure your retirement portfolio may already carry.</description>
-    </item>
-    <item>
-      <title>Warren Buffett's $377 Billion Cash Strategy Could Teach Retirees a Valuable Lesson About AI Stocks</title>
-      <link>https://krcgtv.com/money/investing/buffett-cash-strategy-ai-stocks</link>
-      <guid isPermaLink="true">https://krcgtv.com/money/investing/buffett-cash-strategy-ai-stocks</guid>
-      <pubDate>Sat, 28 Nov 2026 10:30:00 +0000</pubDate>
-      <source>KRCG 13</source>
-      <description>Berkshire Hathaway held $377 billion in cash while keeping large stakes in Apple and Alphabet. Here is what retirement investors can learn from that balance.</description>
-    </item>
-    <item>
-      <title>Successful Retirees Take These 8 Steps 2 Years Before Retiring</title>
-      <link>https://krcgtv.com/money/retirement/retirees-steps-2-years-before-retiring</link>
-      <guid isPermaLink="true">https://krcgtv.com/money/retirement/retirees-steps-2-years-before-retiring</guid>
-      <pubDate>Sat, 28 Nov 2026 10:25:00 +0000</pubDate>
-      <source>KRCG 13</source>
-      <description>Retiring in about two years? These eight money moves could help you leave work with confidence, fewer surprises, and ready for a comfortable retirement.</description>
-    </item>
-    <item>
-      <title>Helias working hard to prep for Grain Valley in Class 5 state semifinal | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/nov/28/helias-working-hard-to-prep-for-grain-valley-in-class-5-state-semifinal/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/28/helias-working-hard-to-prep-for-grain-valley-in-class-5-state-semifinal/</guid>
-      <pubDate>Sat, 28 Nov 2026 06:12:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>The Helias Crusaders put in the work in practice to be successful on game day. The Crusader scout teams, reserves who work against the starting offense and defense to get them as prepared as possible for that week’s opponent, have done their jobs very well as Helias is 12-0 and ranked No. 1 in the state heading into this afternoon’s Class 5 semifinal at No. 10 Grain Valley.</description>
-    </item>
-    <item>
-      <title>Blair Oaks, Centralia meet in anticipated clash in Class 2 state semifinals | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/nov/28/blair-oaks-centralia-meet-in-anticipated-clash-in-class-2-state-semifinals/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/28/blair-oaks-centralia-meet-in-anticipated-clash-in-class-2-state-semifinals/</guid>
-      <pubDate>Sat, 28 Nov 2026 06:11:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>The top-four ranked teams in Class 2 are the final four teams remaining in the state semifinals. Two of them, the Blair Oaks Falcons and the Centralia Panthers, have become familiar with each other through the years with their seasons on the line. That will be the case again this afternoon. Kickoff between fourth-ranked Blair Oaks and third-ranked Centralia is at 1 p.m. at Miller Field in Centralia.</description>
-    </item>
-    <item>
-      <title>Tipton looks for investment to pay off vs. Thayer in Class 1 state semifinals | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/nov/28/tipton-looks-for-investment-to-pay-off-vs-thayer-in-class-1-state-semifinals/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/28/tipton-looks-for-investment-to-pay-off-vs-thayer-in-class-1-state-semifinals/</guid>
-      <pubDate>Sat, 28 Nov 2026 06:10:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>The Tipton Cardinals aren’t taking the opportunity for granted. Top-ranked Tipton is in its consecutive Class 1 state semifinal game, and they are approaching it the same way they did to get to this point. The Cardinals will host the fourth-ranked Thayer Bobcats at 2 p.m. today.</description>
-    </item>
-    <item>
-      <title>Missouri hosting Oklahoma in clash of 7-4 teams to wrap up regular season | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/nov/28/missouri-hosting-oklahoma-in-clash-of-7-4-teams-to-wrap-up-regular-season/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/28/missouri-hosting-oklahoma-in-clash-of-7-4-teams-to-wrap-up-regular-season/</guid>
-      <pubDate>Sat, 28 Nov 2026 06:09:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>The Missouri Tigers will look to win it for their seniors. The 23rd-ranked Tigers are set to host the No. 17 Oklahoma Sooners for Senior Day in the 99th meeting all-time between the longtime conference rivals. Kickoff for the Southeastern Conference finale is scheduled for 3:15 p.m. today at Faurot Field.</description>
-    </item>
-    <item>
-      <title>Missouri stays perfect at home, keeps Arkansas-Pine Bluff winless | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/nov/28/missouri-stays-perfect-at-home-keeps-arkansas-pine-bluff-winless/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/28/missouri-stays-perfect-at-home-keeps-arkansas-pine-bluff-winless/</guid>
-      <pubDate>Sat, 28 Nov 2026 06:08:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>Bryson Tiller scored 21 points while playing through foul trouble to lead Missouri to a 97-61 victory Friday afternoon against Arkansas-Pine Bluff at Mizzou Arena. Missouri won its sixth game in a row and improved to 6-0 at home this season. The Tigers have yet to play a ranked team this season.</description>
-    </item>
-    <item>
-      <title>Missouri women's basketball falls to Tulane in Daytona Beach Classic | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/nov/28/missouri-womens-basketball-falls-to-tulane-in-daytona-beach-classic/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/nov/28/missouri-womens-basketball-falls-to-tulane-in-daytona-beach-classic/</guid>
-      <pubDate>Sat, 28 Nov 2026 06:07:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>The Missouri women’s basketball team opened the Daytona Beach Classic with an 80-64 loss Friday afternoon to the Tulane Green Wave. The score was tied at 35 at halftime. Tulane outscored Missouri 20-14 in the third quarter and 25-15 in the fourth quarter.</description>
-    </item>
-    <item>
-      <title>Arch Manning and No. 3 Texas grind past Texas A&amp;M to clinch an SEC title game spot</title>
-      <link>https://www.columbiamissourian.com/sports/other_sports/arch-manning-and-no-3-texas-grind-past-texas-a-m-to-clinch-an-sec/article_ab235aa8-ef73-5ec8-83f4-91eed7c2e38b.html</link>
-      <guid isPermaLink="true">https://www.columbiamissourian.com/sports/other_sports/arch-manning-and-no-3-texas-grind-past-texas-a-m-to-clinch-an-sec/article_ab235aa8-ef73-5ec8-83f4-91eed7c2e38b.html</guid>
-      <pubDate>Sat, 28 Nov 2026 04:36:00 +0000</pubDate>
-      <source>Columbia Missourian</source>
-      <description>Texas football outlasted Texas A&amp;amp;M 16-6 in the Lone Star Showdown to headline college football action in the top 25 on Friday.</description>
-    </item>
-    <item>
-      <title>Kaskimaki's go-ahead goal helps Blues to 5-3 win over Stars</title>
-      <link>https://www.columbiamissourian.com/sports/pro_sports/kaskimakis-go-ahead-goal-helps-blues-to-5-3-win-over-stars/article_8b4171d5-167e-5c89-827b-81b86c2099dc.html</link>
-      <guid isPermaLink="true">https://www.columbiamissourian.com/sports/pro_sports/kaskimakis-go-ahead-goal-helps-blues-to-5-3-win-over-stars/article_8b4171d5-167e-5c89-827b-81b86c2099dc.html</guid>
-      <pubDate>Sat, 28 Nov 2026 03:47:00 +0000</pubDate>
-      <source>Columbia Missourian</source>
-      <description>Aleksanteri Kaskimaki’s goal in the third period put the St. Louis Blues ahead for good in a 5-3 victory over the Dallas Stars on Friday afternoon.</description>
-    </item>
-    <item>
-      <title>Missouri Men's Basketball wins sixth straight game with rout of UAPB</title>
-      <link>https://krcgtv.com/sports/college/missouri-mens-basketball-wins-sixth-straight-game-with-rout-of-uapb</link>
-      <guid isPermaLink="true">https://krcgtv.com/sports/college/missouri-mens-basketball-wins-sixth-straight-game-with-rout-of-uapb</guid>
-      <pubDate>Sat, 28 Nov 2026 03:11:21 +0000</pubDate>
-      <source>KRCG 13</source>
-      <description>Missouri rolled past Arkansas-Pine Bluff 97-61 as Bryson Tiller and Jason Crowe Jr. scored 21 each. Toni Bryant stuffed the stat sheet with 14 points, 8 boards and 7 blocks.</description>
-    </item>
-    <item>
-      <title>NBC pulls pro-Palestinian ad criticizing US military aid to Israel after SNL airing</title>
-      <link>https://krcgtv.com/news/nation-world/nbc-pulls-pro-palestinian-ad-criticizing-us-military-aid-to-israel-after-snl-airing</link>
-      <guid isPermaLink="true">https://krcgtv.com/news/nation-world/nbc-pulls-pro-palestinian-ad-criticizing-us-military-aid-to-israel-after-snl-airing</guid>
-      <pubDate>Sat, 28 Nov 2026 02:00:34 +0000</pubDate>
-      <source>KRCG 13</source>
-      <description>NBC pulled a pro-Palestinian ad criticizing US military aid to Israel after it aired during a Thanksgiving SNL special. After backlash from Jewish and pro-Israel groups, NBC is reviewing its ad approval process.</description>
-    </item>
-    <item>
-      <title>The National News Desk Weekend Edition</title>
-      <link>https://krcgtv.com/news/nation-world/the-national-news-desk-weekend-edition-11-27-2026</link>
-      <guid isPermaLink="true">https://krcgtv.com/news/nation-world/the-national-news-desk-weekend-edition-11-27-2026</guid>
-      <pubDate>Sat, 28 Nov 2026 01:31:55 +0000</pubDate>
-      <source>KRCG 13</source>
-      <description>KRCG offers coverage of news, sports, weather and local events in the Columbia and Jefferson City, Missouri area, including the communities of New Bloomfield, Shaw, Boonville, Ashland, Hallsville, Sturgeon, Centralia, Mexico, Auxvasse, Fulton, California, Tipton, Eldon, Wardsville, Westphalia and Sedalia, Missouri.</description>
-    </item>
-    <item>
-      <title>WWE superstar dies suddenly at 38</title>
-      <link>https://krcgtv.com/news/nation-world/wwe-superstar-bronson-reed-jermaine-haley-dies-38-how-did-he-pass-away</link>
-      <guid isPermaLink="true">https://krcgtv.com/news/nation-world/wwe-superstar-bronson-reed-jermaine-haley-dies-38-how-did-he-pass-away</guid>
-      <pubDate>Sat, 28 Nov 2026 01:26:55 +0000</pubDate>
-      <source>KRCG 13</source>
-      <description>WWE wrestler Bronson Reed, 38, has died from medical complications, the company says. His death comes weeks after a Crown Jewel injury in Saudi Arabia. Reed leaves behind a pregnant wife and daughter.</description>
-    </item>
-    <item>
-      <title>Rocheport hosts unique 'Wassail Walk' holiday tradition</title>
-      <link>https://www.komu.com/news/midmissourinews/rocheport-hosts-unique-wassail-walk-holiday-tradition/article_13827858-7b60-42d1-86aa-3ca4981fb717.html</link>
-      <guid isPermaLink="true">https://www.komu.com/news/midmissourinews/rocheport-hosts-unique-wassail-walk-holiday-tradition/article_13827858-7b60-42d1-86aa-3ca4981fb717.html</guid>
-      <pubDate>Sat, 28 Nov 2026 01:14:00 +0000</pubDate>
-      <source>KOMU 8</source>
-      <description>Rocheport’s annual Wassail Walk brought families together on Black Friday for spiced cider, caroling and a tree lighting.</description>
-    </item>
-    <item>
-      <title>Vienna firefighters respond to electrical fire at Maries Manor Nursing Facility</title>
-      <link>https://www.komu.com/news/midmissourinews/vienna-firefighters-respond-to-electrical-fire-at-maries-manor-nursing-facility/article_56af66ac-481c-43eb-82d3-924233667012.html</link>
-      <guid isPermaLink="true">https://www.komu.com/news/midmissourinews/vienna-firefighters-respond-to-electrical-fire-at-maries-manor-nursing-facility/article_56af66ac-481c-43eb-82d3-924233667012.html</guid>
-      <pubDate>Sat, 28 Nov 2026 01:14:00 +0000</pubDate>
-      <source>KOMU 8</source>
-      <description>Vienna firefighters responded to an early-morning electrical fire at the Maries Manor Nursing Facility on Friday.</description>
-    </item>
-    <item>
-      <title>Elevated rain chances incoming Saturday night</title>
-      <link>https://www.komu.com/weather/elevated-rain-chances-incoming-saturday-night/article_4fd872b9-e51b-41e2-8bcb-3416daa55a93.html</link>
-      <guid isPermaLink="true">https://www.komu.com/weather/elevated-rain-chances-incoming-saturday-night/article_4fd872b9-e51b-41e2-8bcb-3416daa55a93.html</guid>
-      <pubDate>Sat, 28 Nov 2026 01:14:00 +0000</pubDate>
-      <source>KOMU 8</source>
-      <description>Rain is likely late Saturday night into Sunday morning.</description>
-    </item>
-    <item>
-      <title>Core Inflation Has Run 0.3% a Month Since August - Here’s How to Make Your Savings Keep Up</title>
-      <link>https://krcgtv.com/money/banking/core-inflation-savings-keep-up</link>
-      <guid isPermaLink="true">https://krcgtv.com/money/banking/core-inflation-savings-keep-up</guid>
-      <pubDate>Sat, 28 Nov 2026 00:13:00 +0000</pubDate>
-      <source>KRCG 13</source>
-      <description>Core inflation is still climbing. See what $8,200 earns at the FDIC average versus 4.00% APY, and how to decide if moving savings is worth it this month.</description>
-    </item>
-    <item>
-      <title>Iran issues new threats as war stalemate drags on</title>
-      <link>https://krcgtv.com/news/nation-world/iran-issues-new-threats-as-war-stalemate-drags-on</link>
-      <guid isPermaLink="true">https://krcgtv.com/news/nation-world/iran-issues-new-threats-as-war-stalemate-drags-on</guid>
-      <pubDate>Fri, 27 Nov 2026 23:57:42 +0000</pubDate>
-      <source>KRCG 13</source>
-      <description>Iranian state media dropped an AI-made video showing attacks on Amazon, Microsoft and SpaceX, warning of &amp;ldquo;reparations or destruction,&amp;rdquo; as Trump says the war ends on his terms and sanctions squeeze Iran&amp;rsquo;s economy.</description>
-    </item>
-    <item>
-      <title>A new nuclear space race: U.S., China and Russia compete to power future moon bases</title>
-      <link>https://krcgtv.com/news/nation-world/a-new-nuclear-space-race-us-china-and-russia-compete-to-power-future-moon-bases-launch-deployment</link>
-      <guid isPermaLink="true">https://krcgtv.com/news/nation-world/a-new-nuclear-space-race-us-china-and-russia-compete-to-power-future-moon-bases-launch-deployment</guid>
-      <pubDate>Fri, 27 Nov 2026 23:33:48 +0000</pubDate>
-      <source>KRCG 13</source>
-      <description>A new space race is heating up as the US, China and Russia push nuclear reactors to power permanent moon bases. NASA targets 2030 near the south pole, with a nuclear rover and a $2.1B deep-space reactor plan.</description>
-    </item>
-    <item>
-      <title>Outbound travelers report easy experience at Columbia Regional Airport for day-after-Thanksgiving travel</title>
-      <link>https://abc17news.com/news/transportation/2026/11/27/outbound-travelers-report-easy-experience-at-columbia-regional-airport-for-day-after-thanksgiving-travel/</link>
-      <guid isPermaLink="true">https://abc17news.com/news/transportation/2026/11/27/outbound-travelers-report-easy-experience-at-columbia-regional-airport-for-day-after-thanksgiving-travel/</guid>
-      <pubDate>Fri, 27 Nov 2026 23:20:52 +0000</pubDate>
-      <source>ABC 17 News (KMIZ)</source>
-      <description>&lt;div&gt;&lt;img width=&quot;1024&quot; height=&quot;576&quot; src=&quot;https://abc17news.b-cdn.net/abc17news.com/2026/11/cou-thanksgiving.jpg&quot; class=&quot;attachment-large size-large wp-post-image&quot; alt=&quot;&quot; style=&quot;margin-bottom: 15px;&quot; decoding=&quot;async&quot; fetchpriority=&quot;high&quot; /&gt;&lt;/div&gt;
-&lt;p&gt;COLUMBIA, Mo. (KMIZ) The Transportation Security Administration expects more than 17 million travelers to fly during the Thanksgiving holiday travel period nationwide. While airports across the country prepare for heavy holiday crowds, Columbia Regional Airport saw a relatively quiet evening Friday. Compared to the previous Friday, the terminal had noticeably fewer travelers. Last week, Airport&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://abc17news.com/news/transportation/2026/11/27/outbound-travelers-report-easy-experience-at-columbia-regional-airport-for-day-after-thanksgiving-travel/&quot;&gt;Outbound travelers report easy experience at Columbia Regional Airport for day-after-Thanksgiving travel&lt;/a&gt; appeared first on &lt;a href=&quot;https://abc17news.com&quot;&gt;ABC17NEWS&lt;/a&gt;.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Report: 38% of buy-now-pay-later holiday shoppers expect to fall short on payments</title>
-      <link>https://krcgtv.com/news/nation-world/report-38-of-buy-now-pay-later-holiday-shoppers-expect-to-fall-short-on-payments-credit-cards</link>
-      <guid isPermaLink="true">https://krcgtv.com/news/nation-world/report-38-of-buy-now-pay-later-holiday-shoppers-expect-to-fall-short-on-payments-credit-cards</guid>
-      <pubDate>Fri, 27 Nov 2026 23:11:37 +0000</pubDate>
-      <source>KRCG 13</source>
-      <description>Holiday spending is set to top $1T, up 4.2%, but gift budgets are falling. More shoppers are leaning on credit and buy now, pay later, even as delinquencies rise and many expect trouble paying on time.</description>
-    </item>
-    <item>
-      <title>Vienna Fire Protection District responds to electrical fire at nursing facility</title>
-      <link>https://krcgtv.com/news/local/vienna-fire-protection-district-responds-to-electrical-fire-at-nursing-facility</link>
-      <guid isPermaLink="true">https://krcgtv.com/news/local/vienna-fire-protection-district-responds-to-electrical-fire-at-nursing-facility</guid>
-      <pubDate>Fri, 27 Nov 2026 22:59:38 +0000</pubDate>
-      <source>KRCG 13</source>
-      <description>Fire crews rushed to Maries Manor Nursing Facility at 4:19 a.m. after reports of smoke and flames from an electrical fire. Investigators traced it to a shorted light fixture in a resident&amp;rsquo;s room. No injuries reported.</description>
-    </item>
-    <item>
-      <title>Pregnant New Mexico inmate escapes during transport after prenatal visit, search underway</title>
-      <link>https://krcgtv.com/news/nation-world/new-mexico-inmate-escapes-during-transport-after-prenatal-visit-search-underway</link>
-      <guid isPermaLink="true">https://krcgtv.com/news/nation-world/new-mexico-inmate-escapes-during-transport-after-prenatal-visit-search-underway</guid>
-      <pubDate>Fri, 27 Nov 2026 22:28:44 +0000</pubDate>
-      <source>KRCG 13</source>
-      <description>A multi-agency search continued in Albuquerque after a pregnant inmate escaped from custody while her transport team stopped at a fast-food restaurant, according to the New Mexico Corrections Department.</description>
     </item>
   </channel>
 </rss>
