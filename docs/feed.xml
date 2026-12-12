@@ -6,7 +6,49 @@
     <atom:link href="https://collectivestatic.github.io/midmonews/feed.xml" rel="self" type="application/rss+xml" />
     <description>Unofficial combined feed of Jefferson City News Tribune, KRCG 13, ABC 17 News (KMIZ), KOMU 8, KBIA, and the Columbia Missourian -- built because none of them publish an easily discoverable RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 08:35:09 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:12:17 +0000</lastBuildDate>
+    <item>
+      <title>The story of Christ's birth comes alive through an immersive live Nativity</title>
+      <link>https://www.columbiamissourian.com/news/local/the-story-of-christs-birth-comes-alive-through-an-immersive-live-nativity/article_76cee421-eca6-4327-9d6d-ebd47c59f858.html</link>
+      <guid isPermaLink="true">https://www.columbiamissourian.com/news/local/the-story-of-christs-birth-comes-alive-through-an-immersive-live-nativity/article_76cee421-eca6-4327-9d6d-ebd47c59f858.html</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+      <source>Columbia Missourian</source>
+      <description>The experience continues today at the College Park Seventh-Day Adventist Church.</description>
+    </item>
+    <item>
+      <title>Barbara Jean Goff, May 11, 1947 — Dec. 7, 2026</title>
+      <link>https://www.columbiamissourian.com/obituaries/family_obituary/barbara-jean-goff-may-11-1947-dec-7-2026/article_d8513936-a98e-4916-83b1-9f46bb9df6e3.html</link>
+      <guid isPermaLink="true">https://www.columbiamissourian.com/obituaries/family_obituary/barbara-jean-goff-may-11-1947-dec-7-2026/article_d8513936-a98e-4916-83b1-9f46bb9df6e3.html</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+      <source>Columbia Missourian</source>
+      <description>Barbara Jean Goff passed away at home in Iowa City on Dec. 7.</description>
+    </item>
+    <item>
+      <title>Columbia, Boone County road closures starting Monday</title>
+      <link>https://abc17news.com/news/transportation/2026/12/12/columbia-boone-county-road-closures-starting-monday/</link>
+      <guid isPermaLink="true">https://abc17news.com/news/transportation/2026/12/12/columbia-boone-county-road-closures-starting-monday/</guid>
+      <pubDate>Sat, 12 Dec 2026 11:30:56 +0000</pubDate>
+      <source>ABC 17 News (KMIZ)</source>
+      <description>&lt;div&gt;&lt;img width=&quot;1024&quot; height=&quot;576&quot; src=&quot;https://abc17news.b-cdn.net/abc17news.com/2026/12/videoframe_30920.png&quot; class=&quot;attachment-large size-large wp-post-image&quot; alt=&quot;&quot; style=&quot;margin-bottom: 15px;&quot; decoding=&quot;async&quot; fetchpriority=&quot;high&quot; /&gt;&lt;/div&gt;
+&lt;p&gt;COLUMBIA, Mo. (KMIZ) Drivers in Columbia and Boone County should plan for daytime lane and ramp closures next week as crews continue work on Interstate 70. The westbound I-70 ramp to Business Loop 70 and West Boulevard, Exit 125, will close from 10 a.m. to 3 p.m. on Dec. 15-16. During those hours, Business Loop&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://abc17news.com/news/transportation/2026/12/12/columbia-boone-county-road-closures-starting-monday/&quot;&gt;Columbia, Boone County road closures starting Monday&lt;/a&gt; appeared first on &lt;a href=&quot;https://abc17news.com&quot;&gt;ABC17NEWS&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Forecast: Warm and windy for Saturday afternoon, chances for snow Sunday night</title>
+      <link>https://www.komu.com/weather/forecast-warm-and-windy-for-saturday-afternoon-chances-for-snow-sunday-night/article_e61a639f-4b0b-401a-bba3-6f572484bc7e.html</link>
+      <guid isPermaLink="true">https://www.komu.com/weather/forecast-warm-and-windy-for-saturday-afternoon-chances-for-snow-sunday-night/article_e61a639f-4b0b-401a-bba3-6f572484bc7e.html</guid>
+      <pubDate>Sat, 12 Dec 2026 11:19:00 +0000</pubDate>
+      <source>KOMU 8</source>
+      <description>Quick showers will occur Saturday afternoon with the passing of a cold front. Sunday evening could bring some possible snow to mid-Missouri.</description>
+    </item>
+    <item>
+      <title>Missouri Veterans Commission names Anderson deputy director | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/dec/12/missouri-veterans-commission-names-anderson/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/12/missouri-veterans-commission-names-anderson/</guid>
+      <pubDate>Sat, 12 Dec 2026 10:00:00 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>Retired Army Col. Amy Anderson, who managed plans and programs at the Missouri National Guard's headquarters in Jefferson City, will become deputy director of the Missouri Veterans Commission on Dec. 14.</description>
+    </item>
     <item>
       <title>Hickman girls wrestling wins two weight classes, takes second as a team at War in Wentzville</title>
       <link>https://www.columbiamissourian.com/sports/hickman-girls-wrestling-wins-two-weight-classes-takes-second-as-a-team-at-war-in/article_9c6974cd-1f56-4c3e-ac0a-62177d3d6668.html</link>
@@ -112,6 +154,14 @@
       <description>Jack Benter came off the bench to score 28 points, leading Purdue to a 90-63 rout of No. 17 Tennessee on Friday night.</description>
     </item>
     <item>
+      <title>Shutdown averted for now: What the Senate's funding deal means for Americans</title>
+      <link>https://krcgtv.com/news/nation-world/shutdown-averted-for-now-what-the-senates-funding-deal-means-for-americans</link>
+      <guid isPermaLink="true">https://krcgtv.com/news/nation-world/shutdown-averted-for-now-what-the-senates-funding-deal-means-for-americans</guid>
+      <pubDate>Sat, 12 Dec 2026 03:22:31 +0000</pubDate>
+      <source>KRCG 13</source>
+      <description>Senate passed a last-minute stopgap to avert a shutdown, sending it to Trump, who says he&amp;rsquo;ll sign. It funds most agencies at 2026 levels through March 19, 2027, but budget battles continue.</description>
+    </item>
+    <item>
       <title>Lawmakers blast Nvidia CEO Huang after closed-door hearing; 'I don't recall' responses</title>
       <link>https://krcgtv.com/news/nation-world/lawmakers-blast-nvidia-ceo-huang-after-closed-door-hearing-i-dont-recall-responses-nvidia-</link>
       <guid isPermaLink="true">https://krcgtv.com/news/nation-world/lawmakers-blast-nvidia-ceo-huang-after-closed-door-hearing-i-dont-recall-responses-nvidia-</guid>
@@ -194,6 +244,14 @@
       <description>&lt;div&gt;&lt;img width=&quot;500&quot; height=&quot;293&quot; src=&quot;https://abc17news.b-cdn.net/abc17news.com/2026/01/akbari.jpg&quot; class=&quot;attachment-large size-large wp-post-image&quot; alt=&quot;&quot; style=&quot;margin-bottom: 15px;&quot; decoding=&quot;async&quot; loading=&quot;lazy&quot; /&gt;&lt;/div&gt;
 &lt;p&gt;COLUMBIA, Mo. (KMIZ) A commitment order was extended on Friday for a Jefferson City man accused of killing his wife in January. Malang Akbari, 47, is charged in Cole County with first-degree murder, first-degree child endangerment and armed criminal action. A case review is scheduled for 2 p.m. Monday, July 12, 2027. Akbari was accused&lt;/p&gt;
 &lt;p&gt;The post &lt;a href=&quot;https://abc17news.com/news/crime/2026/12/11/commitment-order-extended-for-man-accused-in-wifes-stabbing-death/&quot;&gt;Commitment order extended for man accused in wife’s stabbing death&lt;/a&gt; appeared first on &lt;a href=&quot;https://abc17news.com&quot;&gt;ABC17NEWS&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>'Lenient sentence': Expert explains why NYC attack suspects are tried in family court</title>
+      <link>https://krcgtv.com/news/nation-world/lenient-sentence-expert-explains-why-nyc-attack-suspects-are-tried-in-family-court-jacky-liang</link>
+      <guid isPermaLink="true">https://krcgtv.com/news/nation-world/lenient-sentence-expert-explains-why-nyc-attack-suspects-are-tried-in-family-court-jacky-liang</guid>
+      <pubDate>Sat, 12 Dec 2026 00:57:06 +0000</pubDate>
+      <source>KRCG 13</source>
+      <description>A 17-year-old is facing murder charges in the death of Chinese chef Jacky Liang, who was attacked on a Brooklyn subway platform on Thanksgiving Eve and died days later. But prosecutors face a major legal complication</description>
     </item>
     <item>
       <title>What to know about the new COVID variant, according to a key MU researcher</title>
@@ -284,6 +342,14 @@
       <pubDate>Fri, 11 Dec 2026 23:30:00 +0000</pubDate>
       <source>KOMU 8</source>
       <description>Netflix has landed the US television rights to the 2030 and 2034 men’s World Cup tournaments.</description>
+    </item>
+    <item>
+      <title>Respiratory illness rising in Missouri as new COVID-19 variant emerges</title>
+      <link>https://www.komu.com/news/health/respiratory-illness-rising-in-missouri-as-new-covid-19-variant-emerges/article_f071978b-a454-46dc-8356-59c9ea37eb51.html</link>
+      <guid isPermaLink="true">https://www.komu.com/news/health/respiratory-illness-rising-in-missouri-as-new-covid-19-variant-emerges/article_f071978b-a454-46dc-8356-59c9ea37eb51.html</guid>
+      <pubDate>Fri, 11 Dec 2026 23:30:00 +0000</pubDate>
+      <source>KOMU 8</source>
+      <description>Missouri is seeing a rise in COVID-19, influenza and RSV cases as a new COVID strand makes its way through the US.</description>
     </item>
     <item>
       <title>Commitment continued for Jefferson City man charged in wife's stabbing death</title>
@@ -398,14 +464,6 @@
       <description>The First Alert Weather Team is tracking rain on Saturday afternoon and possible snow late Sunday night into Monday morning.</description>
     </item>
     <item>
-      <title>Respiratory illness rising in Missouri as new COVID-19 variant emerges</title>
-      <link>https://www.komu.com/news/health/respiratory-illness-rising-in-missouri-as-new-covid-19-variant-emerges/article_f071978b-a454-46dc-8356-59c9ea37eb51.html</link>
-      <guid isPermaLink="true">https://www.komu.com/news/health/respiratory-illness-rising-in-missouri-as-new-covid-19-variant-emerges/article_f071978b-a454-46dc-8356-59c9ea37eb51.html</guid>
-      <pubDate>Fri, 11 Dec 2026 23:30:00 +0000</pubDate>
-      <source>KOMU 8</source>
-      <description>Missouri is seeing a rise in COVID-19, influenza and RSV cases as a new COVID strand makes its way through the US.</description>
-    </item>
-    <item>
       <title>I-70 flyover ramp to be open by Christmas, other openings and closures</title>
       <link>https://www.columbiamissourian.com/news/local/i-70-flyover-ramp-to-be-open-by-christmas-other-openings-and-closures/article_b5ef50cd-d214-554a-8e8d-b136f3954fc6.html</link>
       <guid isPermaLink="true">https://www.columbiamissourian.com/news/local/i-70-flyover-ramp-to-be-open-by-christmas-other-openings-and-closures/article_b5ef50cd-d214-554a-8e8d-b136f3954fc6.html</guid>
@@ -486,6 +544,14 @@
       <description>KRCG offers coverage of news, sports, weather and local events in the Columbia and Jefferson City, Missouri area, including the communities of New Bloomfield, Shaw, Boonville, Ashland, Hallsville, Sturgeon, Centralia, Mexico, Auxvasse, Fulton, California, Tipton, Eldon, Wardsville, Westphalia and Sedalia, Missouri.</description>
     </item>
     <item>
+      <title>MoDOT officials celebrate milestones as work continues to improve Interstate 70</title>
+      <link>https://krcgtv.com/news/local/modot-officials-celebrate-milestones-as-work-continues-to-improve-interstate-70</link>
+      <guid isPermaLink="true">https://krcgtv.com/news/local/modot-officials-celebrate-milestones-as-work-continues-to-improve-interstate-70</guid>
+      <pubDate>Fri, 11 Dec 2026 22:09:23 +0000</pubDate>
+      <source>KRCG 13</source>
+      <description>KRCG offers coverage of news, sports, weather and local events in the Columbia and Jefferson City, Missouri area, including the communities of New Bloomfield, Shaw, Boonville, Ashland, Hallsville, Sturgeon, Centralia, Mexico, Auxvasse, Fulton, California, Tipton, Eldon, Wardsville, Westphalia and Sedalia, Missouri.</description>
+    </item>
+    <item>
       <title>Westbound I-70 to narrow in two locations next week in Boone County</title>
       <link>https://krcgtv.com/news/local/westbound-i-70-to-narrow-in-two-locations-next-week-in-boone-county</link>
       <guid isPermaLink="true">https://krcgtv.com/news/local/westbound-i-70-to-narrow-in-two-locations-next-week-in-boone-county</guid>
@@ -542,6 +608,14 @@
       <pubDate>Fri, 11 Dec 2026 20:37:37 +0000</pubDate>
       <source>KRCG 13</source>
       <description>Washington County deputies arrested Ronald Jay Williamson of Irondale on Friday after an investigation into suspected elderly abuse.</description>
+    </item>
+    <item>
+      <title>Banks Collected $1.6 Billion in Overdraft Fees Last Quarter - The Most in Four Years</title>
+      <link>https://krcgtv.com/money/banking/banks-overdraft-fees-quarter-savings-rates</link>
+      <guid isPermaLink="true">https://krcgtv.com/money/banking/banks-overdraft-fees-quarter-savings-rates</guid>
+      <pubDate>Fri, 11 Dec 2026 20:34:00 +0000</pubDate>
+      <source>KRCG 13</source>
+      <description>Overdraft fees hit a four-year high. See how a checking cushion can protect bills and how $20,000 in high-yield savings could earn $722 more over one year.</description>
     </item>
     <item>
       <title>Doris Albertine Warrick Kenney, May 20, 1936 — Nov. 29, 2026</title>
@@ -922,78 +996,6 @@
       <pubDate>Fri, 11 Dec 2026 10:00:00 +0000</pubDate>
       <source>Jefferson City News Tribune</source>
       <description>Following reports that cyberattacks affected Missouri's unemployment system, Gov. Mike Kehoe on Thursday released an update on the state's information technology security.</description>
-    </item>
-    <item>
-      <title>Hawley proposes nationwide data center moratorium in new bill | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/dec/11/hawley-proposes-nationwide-data-center-moratorium/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/11/hawley-proposes-nationwide-data-center-moratorium/</guid>
-      <pubDate>Fri, 11 Dec 2026 10:00:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>Missouri Sen. Josh Hawley took a hard-line stance against data center development on Wednesday with a new piece of legislation.</description>
-    </item>
-    <item>
-      <title>Heating bills top Americans’ holiday spending worry list | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/dec/11/heating-bills-top-americans-holiday-spending/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/11/heating-bills-top-americans-holiday-spending/</guid>
-      <pubDate>Fri, 11 Dec 2026 10:00:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>WASHINGTON -- Americans have a new Grinch to worry about this holiday season: high heating and electric bills that are hitting just as they budget for gifts and festive meals, a new Reuters/Ipsos poll found.</description>
-    </item>
-    <item>
-      <title>Jefferson City School Board earns clean audit | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/dec/11/jefferson-city-school-board-earns-clean-audit/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/11/jefferson-city-school-board-earns-clean-audit/</guid>
-      <pubDate>Fri, 11 Dec 2026 10:00:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>The Jefferson City School District Board of Education unanimously approved a clean annual financial audit Thursday night while looking ahead to a spring election that will reshape the board's lineup.</description>
-    </item>
-    <item>
-      <title>Jeremy Leven, screenwriter of ‘The Notebook,’ dies at 85 | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/dec/11/jeremy-leven-screenwriter-of-the-notebook-dies-at/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/11/jeremy-leven-screenwriter-of-the-notebook-dies-at/</guid>
-      <pubDate>Fri, 11 Dec 2026 10:00:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>LOS ANGELES -- Jeremy Leven, the creative behind notable films such as &quot;The Notebook,&quot; &quot;My Sister's Keeper&quot; and &quot;Don Juan De Marco,&quot; has died at age 85.</description>
-    </item>
-    <item>
-      <title>Mangione to face NY state murder trial as judge denies double jeopardy bid | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/dec/11/mangione-to-face-ny-state-murder-trial-as-judge/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/11/mangione-to-face-ny-state-murder-trial-as-judge/</guid>
-      <pubDate>Fri, 11 Dec 2026 10:00:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>NEW YORK -- In a major setback for admitted CEO killer Luigi Mangione, a Manhattan judge on Thursday rejected his double jeopardy arguments and let stand the state's murder charges tied to the killing of UnitedHealthcare CEO Brian Thompson.</description>
-    </item>
-    <item>
-      <title>Missouri parents say they hear less of Ozarks accent in their children’s speech | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/dec/11/missouri-parents-say-they-hear-less-of-ozarks/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/11/missouri-parents-say-they-hear-less-of-ozarks/</guid>
-      <pubDate>Fri, 11 Dec 2026 10:00:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>Nearly 7 in 10 Missouri parents who speak with an Ozarks accent said their children sound less like them and more like the people they hear online, according to a national survey.</description>
-    </item>
-    <item>
-      <title>Missouri Veterans Commission names Anderson deputy director | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/dec/11/missouri-veterans-commission-names-anderson/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/11/missouri-veterans-commission-names-anderson/</guid>
-      <pubDate>Fri, 11 Dec 2026 10:00:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>Retired Army Col. Amy Anderson, who managed plans and programs at the Missouri National Guard's headquarters in Jefferson City, will become deputy director of the Missouri Veterans Commission on Dec. 14.</description>
-    </item>
-    <item>
-      <title>MU earns top spot in state in 2027 curriculum, instruction rankings | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/dec/11/mu-earns-top-spot-in-state-in-2027-curriculum/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/11/mu-earns-top-spot-in-state-in-2027-curriculum/</guid>
-      <pubDate>Fri, 11 Dec 2026 10:00:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>The University of Missouri-Columbia has been named No. 1 Master's in Curriculum and Instruction program in the state for 2027, according to rankings released by MastersPrograms.</description>
-    </item>
-    <item>
-      <title>Netanyahu ousted as Gadi Eisenkot becomes Israel’s prime minister | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/dec/11/netanyahu-ousted-as-gadi-eisenkot-becomes-israels/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/11/netanyahu-ousted-as-gadi-eisenkot-becomes-israels/</guid>
-      <pubDate>Fri, 11 Dec 2026 10:00:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>BEIRUT -- The controversy-tinged reign of Benjamin Netanyahu, the prime minister who shaped Israel's trajectory during three decades, came to an end on Thursday -- a least for now -- after the country's parliament gave a confidence vote to a fragile coalition government united by little more than the anti-Netanyahu animus.</description>
     </item>
   </channel>
 </rss>
