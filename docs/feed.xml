@@ -6,7 +6,111 @@
     <atom:link href="https://collectivestatic.github.io/midmonews/feed.xml" rel="self" type="application/rss+xml" />
     <description>Unofficial combined feed of Jefferson City News Tribune, KRCG 13, ABC 17 News (KMIZ), KOMU 8, KBIA, and the Columbia Missourian -- built because none of them publish an easily discoverable RSS feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 06:56:24 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 10:31:55 +0000</lastBuildDate>
+    <item>
+      <title>Winter weather system bringing snow to Mid-Missouri | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/dec/14/winter-weather-system-to-bring-snow-to-mid-missouri-through-monday-evening/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/14/winter-weather-system-to-bring-snow-to-mid-missouri-through-monday-evening/</guid>
+      <pubDate>Mon, 14 Dec 2026 10:16:00 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>Snow is expected to continue across much of central Missouri into Monday afternoon.</description>
+    </item>
+    <item>
+      <title>Missouri is spending $74 million to change way children learn to read | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/dec/14/missouri-is-spending-74-million-to-change-way/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/14/missouri-is-spending-74-million-to-change-way/</guid>
+      <pubDate>Mon, 14 Dec 2026 10:00:30 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>Missouri is investing nearly $74 million to change how children learn to read. The state is training thousands of teachers and expanding a classroom coaching model already in use in Phelps County schools.</description>
+    </item>
+    <item>
+      <title>Missouri turns down grace period for Medicaid work requirements | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/dec/14/missouri-turns-down-grace-period-for-medicaid/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/14/missouri-turns-down-grace-period-for-medicaid/</guid>
+      <pubDate>Mon, 14 Dec 2026 10:00:30 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>Missouri has rejected a federal offer that the state estimates could have helped nearly 30,000 Missourians get or keep Medicaid coverage when new work requirements go into effect Jan. 1.</description>
+    </item>
+    <item>
+      <title>Giving Oak fundraising program sees early success | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/dec/14/giving-oak-fundraising-program-sees-early-success/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/14/giving-oak-fundraising-program-sees-early-success/</guid>
+      <pubDate>Mon, 14 Dec 2026 10:00:20 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>The Giving Oak donor tree program has quickly begun raising revenue to help pay for Jefferson City Parks' proposed inclusive playground.</description>
+    </item>
+    <item>
+      <title>Missouri sports betting taxes outpace projections, but funding for school lags | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/dec/14/missouri-sports-betting-taxes-outpace-projections/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/14/missouri-sports-betting-taxes-outpace-projections/</guid>
+      <pubDate>Mon, 14 Dec 2026 10:00:20 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>One year after Missouri legalized sports betting, the state has collected more than $17.75 million in wagering taxes, nearly 3.7 times the $4.8 million first-year projection made by supporters of the 2024 ballot measure that legalized gambling.</description>
+    </item>
+    <item>
+      <title>Cole County emergency vehicles can now send alerts to nearby drivers | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/dec/14/cole-county-emergency-vehicles-can-now-send/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/14/cole-county-emergency-vehicles-can-now-send/</guid>
+      <pubDate>Mon, 14 Dec 2026 10:00:14 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>Drivers using Waze or Apple Maps can now receive alerts when a Cole County Emergency Services vehicle approaches with its emergency lights on. The alerts also warn drivers when crews are working at a roadside scene.</description>
+    </item>
+    <item>
+      <title>BIZBEAT: Spellslingers and Sportscards combines TCG products, sports cards and new store | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/dec/14/biz-beat-spellslingers-and-sportscards-combines/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/14/biz-beat-spellslingers-and-sportscards-combines/</guid>
+      <pubDate>Mon, 14 Dec 2026 10:00:10 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>With the November opening of Spellslingers and Sportscards at 1445 Christy Drive, Suite B, Jefferson City once again has a sports card shop, one that also stocks trading card game (TCG) products.</description>
+    </item>
+    <item>
+      <title>AI upends mathematics as machines tackle problems once reserved for humans | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/dec/14/ai-upends-mathematics-as-machines-tackle-problems-once-reserved-for-humans/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/14/ai-upends-mathematics-as-machines-tackle-problems-once-reserved-for-humans/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:35:00 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>In May, an OpenAI model solved an 80-year-old mathematical puzzle known as the planar unit distance problem. In September, another model cracked the Navier-Stokes existence and smoothness problem, one of seven Millennium Prize Problems carrying $1 million rewards.</description>
+    </item>
+    <item>
+      <title>Bengals battle past Chiefs, assume first place in AFC North | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/dec/14/bengals-battle-past-chiefs-assume-first-place-in-afc-north/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/14/bengals-battle-past-chiefs-assume-first-place-in-afc-north/</guid>
+      <pubDate>Mon, 14 Dec 2026 06:12:00 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>Cincinnati’s Bryan Cook intercepted Patrick Mahomes in the end zone with less than four minutes remaining as the Bengals moved atop the AFC North standings with a 30-20 victory Sunday afternoon in the rain against the Kansas City Chiefs. Facing third-and-goal from the Cincinnati 4-yard line and trailing 23-20, Mahomes floated a pass intended for Travis Kelce that Cook intercepted in the end zone. The turnover ended a 16-play drive.</description>
+    </item>
+    <item>
+      <title>NFL Injury Roundup: Mahomes downplays hurt hamstring | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/dec/14/nfl-injury-roundup-mahomes-downplays-hurt-hamstring/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/14/nfl-injury-roundup-mahomes-downplays-hurt-hamstring/</guid>
+      <pubDate>Mon, 14 Dec 2026 06:11:00 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>Patrick Mahomes pulled a hamstring late in the Kansas City Chiefs’ 30-20 loss Sunday to the Cincinnati Bengals, but the superstar quarterback said postgame he didn’t expect to miss any time. Mahomes came up holding his left hamstring after a 12-yard run that was nullified by a holding penalty during the fourth quarter. He stayed in the game despite indications that the injury was bothering him.</description>
+    </item>
+    <item>
+      <title>NFL Capsules: Allen, Bills make 17-point comeback to stun Packers | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/dec/14/nfl-capsules-allen-bills-make-17-point-comeback-to-stun-packers/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/14/nfl-capsules-allen-bills-make-17-point-comeback-to-stun-packers/</guid>
+      <pubDate>Mon, 14 Dec 2026 06:10:00 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>Josh Allen scored on a 1-yard sneak with 21 seconds left to give AFC-leading Buffalo a comeback victory Sunday night against Green Bay, diminishing the Packers’ playoff hopes.</description>
+    </item>
+    <item>
+      <title>Missouri women's basketball wins shootout against Saint Louis | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/dec/14/missouri-womens-basketball-wins-shootout-against-saint-louis/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/14/missouri-womens-basketball-wins-shootout-against-saint-louis/</guid>
+      <pubDate>Mon, 14 Dec 2026 06:09:00 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>The Missouri women's basketball team surpassed 100 points for the third time this season Sunday afternoon, defeating the Saint Louis Billikens 104-88 at Mizzou Arena. Missouri attempted 74 shots, nearly averaging one shot per 30 seconds, and finished shooting 48.6 percent from the floor. So did the Billikens, who made 34 of their 70 shot attempts in the high-scoring contest.</description>
+    </item>
+    <item>
+      <title>Lightning strike four times in second period, rout Blues 7-2 | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/dec/14/lightning-strike-four-times-in-second-period-rout-blues-7-2/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/14/lightning-strike-four-times-in-second-period-rout-blues-7-2/</guid>
+      <pubDate>Mon, 14 Dec 2026 06:08:00 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>Brayden Point and John Carlson scored 50 seconds apart in a four-goal second period as the Tampa Bay Lightning exploded for a 7-2 victory Sunday night against the St. Louis Blues. Point recorded two goals and two assists, and Carlson and Gage Goncalves recorded a goal and two assists each. Jake Guentzel posted a goal and a helper, while Jakob Pelletier and Ryan McDonagh tallied.</description>
+    </item>
     <item>
       <title>Tomlin declined Michigan interview, NFL interest rising | Jefferson City News-Tribune</title>
       <link>https://www.newstribune.com/news/2026/dec/14/tomlin-declined-michigan-interview-nfl-interest-rising/</link>
@@ -104,20 +208,20 @@
       <description>Missouri&amp;rsquo;s offense erupted for 104 points Sunday as the Tigers cruised past Saint Louis 104-88 at Mizzou Arena.Senior guard Grace Slaughter led Mizzou (9-4, 0-0 SEC) with a season-high 27 points to go with two rebounds</description>
     </item>
     <item>
-      <title>Bothwell Regional Health Center will stay open despite cybersecurity threat</title>
-      <link>https://www.komu.com/news/health/bothwell-regional-health-center-will-stay-open-despite-cybersecurity-threat/article_259c027d-3ff4-43a4-a1ac-68005c46e8a3.html</link>
-      <guid isPermaLink="true">https://www.komu.com/news/health/bothwell-regional-health-center-will-stay-open-despite-cybersecurity-threat/article_259c027d-3ff4-43a4-a1ac-68005c46e8a3.html</guid>
-      <pubDate>Mon, 14 Dec 2026 05:00:00 +0000</pubDate>
-      <source>KOMU 8</source>
-      <description>The Bothwell Regional Health Center will keep its hospital and clinics open while it continues to investigate a cybersecurity threat.</description>
-    </item>
-    <item>
       <title>Former MU defensive end Young records sack in 33-32 loss to Bucs</title>
       <link>https://www.columbiamissourian.com/sports/mizzou_sports/former-mu-defensive-end-young-records-sack-in-33-32-loss-to-bucs/article_95f4a963-2533-505d-bf61-b1cdb42f7db9.html</link>
       <guid isPermaLink="true">https://www.columbiamissourian.com/sports/mizzou_sports/former-mu-defensive-end-young-records-sack-in-33-32-loss-to-bucs/article_95f4a963-2533-505d-bf61-b1cdb42f7db9.html</guid>
       <pubDate>Mon, 14 Dec 2026 05:00:00 +0000</pubDate>
       <source>Columbia Missourian</source>
       <description>Baker Mayfield threw a 10-yard touchdown pass to a diving Cade Otton on the game’s final play to give the Tampa Bay Buccaneers a 33-32 win over the Baltimore Ravens.</description>
+    </item>
+    <item>
+      <title>Bothwell Regional Health Center will stay open despite cybersecurity threat</title>
+      <link>https://www.komu.com/news/health/bothwell-regional-health-center-will-stay-open-despite-cybersecurity-threat/article_259c027d-3ff4-43a4-a1ac-68005c46e8a3.html</link>
+      <guid isPermaLink="true">https://www.komu.com/news/health/bothwell-regional-health-center-will-stay-open-despite-cybersecurity-threat/article_259c027d-3ff4-43a4-a1ac-68005c46e8a3.html</guid>
+      <pubDate>Mon, 14 Dec 2026 05:00:00 +0000</pubDate>
+      <source>KOMU 8</source>
+      <description>The Bothwell Regional Health Center will keep its hospital and clinics open while it continues to investigate a cybersecurity threat.</description>
     </item>
     <item>
       <title>Former Mizzou forward Porter scores 28 points in his debut as Pelicans down Kings 122-110</title>
@@ -528,14 +632,6 @@
       <description></description>
     </item>
     <item>
-      <title>Mild weather, numerous volunteers make for quick work at wreath project | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/dec/13/mild-weather-numerous-volunteers-make-for-quick/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/13/mild-weather-numerous-volunteers-make-for-quick/</guid>
-      <pubDate>Sun, 13 Dec 2026 10:00:50 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>Under mild December skies, the grounds of the Jefferson City National Cemetery were filled with people Saturday morning as more than 200 volunteers gathered to honor the veterans buried there by placing a wreath on every grave.</description>
-    </item>
-    <item>
       <title>Appeals court upholds lodging tax use for conference center project | Jefferson City News-Tribune</title>
       <link>https://www.newstribune.com/news/2026/dec/13/appeals-court-upholds-lodging-tax-use-for/</link>
       <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/13/appeals-court-upholds-lodging-tax-use-for/</guid>
@@ -544,12 +640,12 @@
       <description>A Missouri appeals court has upheld Jefferson City's use of lodging tax revenue to support a planned downtown conference center project, rejecting a lawsuit brought by local hotel owners who argued the spending violated state law and the Missouri Constitution.</description>
     </item>
     <item>
-      <title>Wrapping paper, wagging tails highlight K9s on the Front Line event | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/dec/13/wrapping-paper-wagging-tails-highlight-k9s-on-the/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/13/wrapping-paper-wagging-tails-highlight-k9s-on-the/</guid>
-      <pubDate>Sun, 13 Dec 2026 10:00:45 +0000</pubDate>
+      <title>Mild weather, numerous volunteers make for quick work at wreath project | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/dec/13/mild-weather-numerous-volunteers-make-for-quick/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/13/mild-weather-numerous-volunteers-make-for-quick/</guid>
+      <pubDate>Sun, 13 Dec 2026 10:00:50 +0000</pubDate>
       <source>Jefferson City News Tribune</source>
-      <description>There was lots of wrapping paper and plenty of wagging tails on Saturday at the K9s on the Front Line training facility as the local nonprofit held its annual Christmas event.</description>
+      <description>Under mild December skies, the grounds of the Jefferson City National Cemetery were filled with people Saturday morning as more than 200 volunteers gathered to honor the veterans buried there by placing a wreath on every grave.</description>
     </item>
     <item>
       <title>Cork &amp; Board returns as Cork Deli &amp; Bar | Jefferson City News-Tribune</title>
@@ -558,6 +654,14 @@
       <pubDate>Sun, 13 Dec 2026 10:00:45 +0000</pubDate>
       <source>Jefferson City News Tribune</source>
       <description>After the June closure of Cork and Board at 124 E. High St., the space is open again. And under new owner Taisir Yanis, the renamed Cork Deli &amp; Bar is serving up sandwiches, cocktails and more.</description>
+    </item>
+    <item>
+      <title>Wrapping paper, wagging tails highlight K9s on the Front Line event | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/dec/13/wrapping-paper-wagging-tails-highlight-k9s-on-the/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/13/wrapping-paper-wagging-tails-highlight-k9s-on-the/</guid>
+      <pubDate>Sun, 13 Dec 2026 10:00:45 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>There was lots of wrapping paper and plenty of wagging tails on Saturday at the K9s on the Front Line training facility as the local nonprofit held its annual Christmas event.</description>
     </item>
     <item>
       <title>Lincoln University commissions new Army officer | Jefferson City News-Tribune</title>
@@ -698,12 +802,44 @@ I think it's amazing that no legacy media outlet or even this newspaper is repor
       <description>Here's a list of events coming to Missouri's Capital City in the coming weeks:</description>
     </item>
     <item>
+      <title>BETTER BUSINESS BUREAU: Beware of holiday-specific scams | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/dec/13/better-business-bureau-beware-of-holiday-specific/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/13/better-business-bureau-beware-of-holiday-specific/</guid>
+      <pubDate>Sun, 13 Dec 2026 10:00:00 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>'Tis the season to send and receive packages. The holiday season is one of the busiest times of the year for shipping companies with millions of packages being sent and received. So it's only natural that scammers will try to take advantage of the situation.</description>
+    </item>
+    <item>
+      <title>Chocolate, beer, politics: What to see in 3 busy days in Brussels | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/dec/13/chocolate-beer-politics-what-to-see-in-3-busy/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/13/chocolate-beer-politics-what-to-see-in-3-busy/</guid>
+      <pubDate>Sun, 13 Dec 2026 10:00:00 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>BRUSSELS -- Brussels, packed with history plus foodie treats, offers much to see within a compact area.</description>
+    </item>
+    <item>
       <title>COMMENTARY: Stomping subway murder: First ignored, then reported too vaguely | Jefferson City News-Tribune</title>
       <link>https://www.newstribune.com/news/2026/dec/13/commentary-stomping-subway-murder-first-ignored/</link>
       <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/13/commentary-stomping-subway-murder-first-ignored/</guid>
       <pubDate>Sun, 13 Dec 2026 10:00:00 +0000</pubDate>
       <source>Jefferson City News Tribune</source>
       <description>Even crime-hardened New York City was shocked by the Brooklyn subway-platform murder of Liang Jie Cai, a 42-year-old Chinese immigrant and father. He was brutally beaten and stomped on the neck by a pair of black teenagers -- ages 17 and 13 (actually, 12 during the assault). It happened on Nov. 25, the night before Thanksgiving, and Liang died on Dec. 4.</description>
+    </item>
+    <item>
+      <title>COMMENTARY: Stop handing out taxpayer-funded welfare to immigrants | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/dec/13/commentary-stop-handing-out-taxpayer-funded/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/13/commentary-stop-handing-out-taxpayer-funded/</guid>
+      <pubDate>Sun, 13 Dec 2026 10:00:00 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>America needs a new immigration system that welcomes people of all races and ethnicities, provided they can support themselves and their families. We taxpayers are fed up with footing the bill for the world's handout seekers.</description>
+    </item>
+    <item>
+      <title>Permitting bill heads to Trump’s desk with Schmitt measure on land restoration | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/dec/13/permitting-bill-heads-to-trumps-desk-with-schmitt/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/13/permitting-bill-heads-to-trumps-desk-with-schmitt/</guid>
+      <pubDate>Sun, 13 Dec 2026 10:00:00 +0000</pubDate>
+      <source>Jefferson City News Tribune</source>
+      <description>Federal regulators could require transmission line developers to restore land after construction under a permitting bill headed to President Donald Trump for his signature, according to U.S. Sen. Eric Schmitt's office.</description>
     </item>
     <item>
       <title>Review: ‘George Michael: The Faith Tour’ captures pop star at his peak | Jefferson City News-Tribune</title>
@@ -730,22 +866,6 @@ I think it's amazing that no legacy media outlet or even this newspaper is repor
       <description>WASHINGTON -- Four senior U.S. Senate Democrats said Friday that they are opening an investigation into President Donald Trump's decision to use at least $300 million from a settlement with TikTok to pay for construction of his proposed triumphal arch in Washington and other projects.</description>
     </item>
     <item>
-      <title>Trump signs temporary spending bill to avert government shutdown | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/dec/13/trump-signs-temporary-spending-bill-to-avert/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/13/trump-signs-temporary-spending-bill-to-avert/</guid>
-      <pubDate>Sun, 13 Dec 2026 10:00:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>President Donald Trump signed federal spending legislation that avoids a U.S. government shutdown and funds most government agencies through March 19, shortly after lawmakers in Washington passed the measure.</description>
-    </item>
-    <item>
-      <title>Permitting bill heads to Trump’s desk with Schmitt measure on land restoration | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/dec/13/permitting-bill-heads-to-trumps-desk-with-schmitt/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/13/permitting-bill-heads-to-trumps-desk-with-schmitt/</guid>
-      <pubDate>Sun, 13 Dec 2026 10:00:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>Federal regulators could require transmission line developers to restore land after construction under a permitting bill headed to President Donald Trump for his signature, according to U.S. Sen. Eric Schmitt's office.</description>
-    </item>
-    <item>
       <title>Trump bets blockade will make Iran buckle, but allies are skeptical | Jefferson City News-Tribune</title>
       <link>https://www.newstribune.com/news/2026/dec/13/trump-bets-blockade-will-make-iran-buckle-but/</link>
       <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/13/trump-bets-blockade-will-make-iran-buckle-but/</guid>
@@ -754,28 +874,12 @@ I think it's amazing that no legacy media outlet or even this newspaper is repor
       <description>The Trump administration is betting that its bid to push Iran's economy toward collapse will be more effective and less politically toxic at home than the military campaign that dominated much of this year.</description>
     </item>
     <item>
-      <title>COMMENTARY: Stop handing out taxpayer-funded welfare to immigrants | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/dec/13/commentary-stop-handing-out-taxpayer-funded/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/13/commentary-stop-handing-out-taxpayer-funded/</guid>
+      <title>Trump signs temporary spending bill to avert government shutdown | Jefferson City News-Tribune</title>
+      <link>https://www.newstribune.com/news/2026/dec/13/trump-signs-temporary-spending-bill-to-avert/</link>
+      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/13/trump-signs-temporary-spending-bill-to-avert/</guid>
       <pubDate>Sun, 13 Dec 2026 10:00:00 +0000</pubDate>
       <source>Jefferson City News Tribune</source>
-      <description>America needs a new immigration system that welcomes people of all races and ethnicities, provided they can support themselves and their families. We taxpayers are fed up with footing the bill for the world's handout seekers.</description>
-    </item>
-    <item>
-      <title>Chocolate, beer, politics: What to see in 3 busy days in Brussels | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/dec/13/chocolate-beer-politics-what-to-see-in-3-busy/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/13/chocolate-beer-politics-what-to-see-in-3-busy/</guid>
-      <pubDate>Sun, 13 Dec 2026 10:00:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>BRUSSELS -- Brussels, packed with history plus foodie treats, offers much to see within a compact area.</description>
-    </item>
-    <item>
-      <title>BETTER BUSINESS BUREAU: Beware of holiday-specific scams | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/dec/13/better-business-bureau-beware-of-holiday-specific/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/13/better-business-bureau-beware-of-holiday-specific/</guid>
-      <pubDate>Sun, 13 Dec 2026 10:00:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>'Tis the season to send and receive packages. The holiday season is one of the busiest times of the year for shipping companies with millions of packages being sent and received. So it's only natural that scammers will try to take advantage of the situation.</description>
+      <description>President Donald Trump signed federal spending legislation that avoids a U.S. government shutdown and funds most government agencies through March 19, shortly after lawmakers in Washington passed the measure.</description>
     </item>
     <item>
       <title>ACA signups expected to decline again with enrollees encountering new hurdles | Jefferson City News-Tribune</title>
@@ -874,110 +978,6 @@ I think it's amazing that no legacy media outlet or even this newspaper is repor
       <pubDate>Sun, 13 Dec 2026 06:25:00 +0000</pubDate>
       <source>Jefferson City News Tribune</source>
       <description>Braden Frager scored 22 points and Pryce Sandfort recovered from a slow start to add 20 as No. 24 Nebraska rallied late in the second half to pull off an 83-75 overtime victory Saturday night against Missouri. Boden Kapke scored 16 points with eight rebounds as the Cornhuskers rallied from a 13-point deficit with just more than eight minutes remaining in regulation. Nebraska was without point guard Trevan Leonhardt, who did not travel with the team because of an illness.</description>
-    </item>
-    <item>
-      <title>Press Box: Tigers reaching new low following overtime loss to Nebraska | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/dec/13/press-box-tigers-reaching-new-low-following-overtime-loss-to-nebraska/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/13/press-box-tigers-reaching-new-low-following-overtime-loss-to-nebraska/</guid>
-      <pubDate>Sun, 13 Dec 2026 06:24:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>As we approach mid-December, less than two weeks until Christmas, we should be embracing the holiday cheer. But if you’re a Missouri men’s basketball fan, you might be more interested in celebrating Festivus this holiday season, hoping to air your grievances in a one-on-one sitdown with coach Dennis Gates.</description>
-    </item>
-    <item>
-      <title>Kelly hired as football coach at Western Michigan | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/dec/13/kelly-hired-as-football-coach-at-western-michigan/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/13/kelly-hired-as-football-coach-at-western-michigan/</guid>
-      <pubDate>Sun, 13 Dec 2026 06:17:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>Brian Kelly, who has 200 victories across 22 seasons as a Division I head football coach, including a berth in the BCS National Championship Game for Notre Dame in the 2012 season, was named Western Michigan’s head coach Saturday, with ESPN reporting Kelly has agreed to a five-year contract.</description>
-    </item>
-    <item>
-      <title>White’s brace lifts Whitecaps past St. Louis City, into MLS Cup final | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/dec/13/whites-brace-lifts-whitecaps-past-st-louis-city-into-mls-cup-final/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/13/whites-brace-lifts-whitecaps-past-st-louis-city-into-mls-cup-final/</guid>
-      <pubDate>Sun, 13 Dec 2026 06:16:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>Brian White scored his second and third postseason goals to lift the Vancouver Whitecaps into their second consecutive MLS Cup final with a 2-0 win Saturday night against St. Louis City in the Western Conference final. White’s goals were his 23rd and 24th in all competitions this season for West No. 1 seed Vancouver, which will host the final Friday against East No. 3 seed New England.</description>
-    </item>
-    <item>
-      <title>Blair Oaks' Kempker takes runner-up at Wonder Women | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/dec/13/blair-oaks-kempker-takes-runner-up-at-wonder-women/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/13/blair-oaks-kempker-takes-runner-up-at-wonder-women/</guid>
-      <pubDate>Sun, 13 Dec 2026 06:15:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>Macie Kempker of Blair Oaks took second place out of 57 wrestlers in the 105-pound bracket of the Wonder Women Tournament, held Friday and Saturday at St. Charles Family Arena.</description>
-    </item>
-    <item>
-      <title>Girls Wrestling: Capital City's Anderson places third at Wonder Women | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/dec/13/girls-wrestling-capital-citys-anderson-places-third-at-wonder-women/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/13/girls-wrestling-capital-citys-anderson-places-third-at-wonder-women/</guid>
-      <pubDate>Sun, 13 Dec 2026 06:14:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>Capital City’s Athena Anderson came in third place out of 50 wrestlers in the 155-pound bracket of the Wonder Women Tournament, which was held Friday and Saturday at St. Charles Family Arena.</description>
-    </item>
-    <item>
-      <title>Girls Wrestling: Starks leads Jefferson City at Wonder Women | Jefferson City News-Tribune</title>
-      <link>https://www.newstribune.com/news/2026/dec/13/girls-wrestling-starks-leads-jefferson-city-at-wonder-women/</link>
-      <guid isPermaLink="true">https://www.newstribune.com/news/2026/dec/13/girls-wrestling-starks-leads-jefferson-city-at-wonder-women/</guid>
-      <pubDate>Sun, 13 Dec 2026 06:13:00 +0000</pubDate>
-      <source>Jefferson City News Tribune</source>
-      <description>Ava Starks posted a 4-2 record to lead the Jefferson City Lady Jays in the Wonder Women Tournament, held Friday and Saturday at St. Charles Family Arena.</description>
-    </item>
-    <item>
-      <title>Missouri Men's Basketball drops in heartbreaking fashion to 24th ranked Nebraska</title>
-      <link>https://krcgtv.com/sports/college/missouri-mens-basketball-drops-in-heartbreaking-fashion-to-24th-ranked-nebraska</link>
-      <guid isPermaLink="true">https://krcgtv.com/sports/college/missouri-mens-basketball-drops-in-heartbreaking-fashion-to-24th-ranked-nebraska</guid>
-      <pubDate>Sun, 13 Dec 2026 05:44:05 +0000</pubDate>
-      <source>KRCG 13</source>
-      <description>KRCG offers coverage of news, sports, weather and local events in the Columbia and Jefferson City, Missouri area, including the communities of New Bloomfield, Shaw, Boonville, Ashland, Hallsville, Sturgeon, Centralia, Mexico, Auxvasse, Fulton, California, Tipton, Eldon, Wardsville, Westphalia and Sedalia, Missouri.</description>
-    </item>
-    <item>
-      <title>Smith-Cotton and Helias Wrestling place top 5 in Missouri Duals</title>
-      <link>https://krcgtv.com/sports/high-school/smith-cotton-and-helias-wrestling-place-top-5-in-missouri-duals</link>
-      <guid isPermaLink="true">https://krcgtv.com/sports/high-school/smith-cotton-and-helias-wrestling-place-top-5-in-missouri-duals</guid>
-      <pubDate>Sun, 13 Dec 2026 05:39:44 +0000</pubDate>
-      <source>KRCG 13</source>
-      <description></description>
-    </item>
-    <item>
-      <title>Father Tolton and Osage partake in final day of Norm Stewart Classic</title>
-      <link>https://krcgtv.com/sports/high-school/father-tolton-and-osage-partake-in-final-day-of-norm-stewart-classic</link>
-      <guid isPermaLink="true">https://krcgtv.com/sports/high-school/father-tolton-and-osage-partake-in-final-day-of-norm-stewart-classic</guid>
-      <pubDate>Sun, 13 Dec 2026 05:36:56 +0000</pubDate>
-      <source>KRCG 13</source>
-      <description></description>
-    </item>
-    <item>
-      <title>Republicans will win two Louisiana House seats, CNN projects, delivering rare victory for GOP’s redistricting efforts</title>
-      <link>https://www.komu.com/news/elections/republicans-will-win-two-louisiana-house-seats-cnn-projects-delivering-rare-victory-for-gop-s/article_bcb2dda1-443a-5fd2-b343-55eeccf85d83.html</link>
-      <guid isPermaLink="true">https://www.komu.com/news/elections/republicans-will-win-two-louisiana-house-seats-cnn-projects-delivering-rare-victory-for-gop-s/article_bcb2dda1-443a-5fd2-b343-55eeccf85d83.html</guid>
-      <pubDate>Sun, 13 Dec 2026 04:44:00 +0000</pubDate>
-      <source>KOMU 8</source>
-      <description>(CNN) — Republicans will win two House seats in deep-red Louisiana, CNN’s Decision Desk projects, capping a midterm election season that saw Democrats seize control of the incoming Congress amid</description>
-    </item>
-    <item>
-      <title>Bürki's three saves aren't enough as St. Louis gets shut out of trip to MLS Cup</title>
-      <link>https://www.columbiamissourian.com/sports/pro_sports/b-rkis-three-saves-arent-enough-as-st-louis-gets-shut-out-of-trip-to/article_667d8547-5b47-5e4e-9200-f6520650ab79.html</link>
-      <guid isPermaLink="true">https://www.columbiamissourian.com/sports/pro_sports/b-rkis-three-saves-arent-enough-as-st-louis-gets-shut-out-of-trip-to/article_667d8547-5b47-5e4e-9200-f6520650ab79.html</guid>
-      <pubDate>Sun, 13 Dec 2026 04:39:00 +0000</pubDate>
-      <source>Columbia Missourian</source>
-      <description>The Vancouver Whitecaps beat St. Louis City 2-0 to win the Western Conference championship for the second consecutive season.</description>
-    </item>
-    <item>
-      <title>Burki's three saves aren't enough as St. Louis gets shut out of trip to MLS cup</title>
-      <link>https://www.columbiamissourian.com/sports/pro_sports/burkis-three-saves-arent-enough-as-st-louis-gets-shut-out-of-trip-to-mls/article_667d8547-5b47-5e4e-9200-f6520650ab79.html</link>
-      <guid isPermaLink="true">https://www.columbiamissourian.com/sports/pro_sports/burkis-three-saves-arent-enough-as-st-louis-gets-shut-out-of-trip-to-mls/article_667d8547-5b47-5e4e-9200-f6520650ab79.html</guid>
-      <pubDate>Sun, 13 Dec 2026 04:39:00 +0000</pubDate>
-      <source>Columbia Missourian</source>
-      <description>The Vancouver Whitecaps beat St. Louis City 2-0 to win the Western Conference championship for the second consecutive season.</description>
-    </item>
-    <item>
-      <title>Faces new and old shine on final day of Norm Stewart Classic</title>
-      <link>https://www.columbiamissourian.com/sports/prep_sports/faces-new-and-old-shine-on-final-day-of-norm-stewart-classic/article_6b66ba7a-0d0a-4c68-b4df-f250e2f7ab83.html</link>
-      <guid isPermaLink="true">https://www.columbiamissourian.com/sports/prep_sports/faces-new-and-old-shine-on-final-day-of-norm-stewart-classic/article_6b66ba7a-0d0a-4c68-b4df-f250e2f7ab83.html</guid>
-      <pubDate>Sun, 13 Dec 2026 03:51:00 +0000</pubDate>
-      <source>Columbia Missourian</source>
-      <description>The final day of the Norm Stewart Classic saw successful squads return for more success, and previous losers seek revenge. Others received their first taste of the action Saturday.</description>
     </item>
   </channel>
 </rss>
